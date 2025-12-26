@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,location,capacity_units,current_occupancy,manager_name
+1,Depósito 1,Buenos Aires,87186,54,Laura Torres
+2,Depósito 2,Córdoba,36317,60,Sofía Ramírez
+3,Depósito 3,Rosario,26906,65,Laura Torres
+4,Depósito 4,Mendoza,44165,81,Martín González
+5,Depósito 5,La Plata,13951,66,Diego Fernández

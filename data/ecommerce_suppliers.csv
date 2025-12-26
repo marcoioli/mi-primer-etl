@@ -1,0 +1,9 @@
+supplier_id,supplier_name,contact_name,email,phone,address,rating,is_active
+1,Distribuidora Norte,María García,contact@distribuidoranorte.com,+1 857-340-4864,8941 Buenos Aires,3.8,false
+2,Importadora Sur,Carlos López,contact@importadorasur.com,+1 343-120-6815,3862 La Plata,4.7,true
+3,Mayorista Central,María García,contact@mayoristacentral.com,+1 218-670-5187,6274 Mar del Plata,3.9,true
+4,Logística Express,María García,contact@logísticaexpress.com,+1 696-395-4883,2979 Buenos Aires,3.8,false
+5,Proveedores Unidos,Juan Pérez,contact@proveedoresunidos.com,+1 786-339-1051,6255 Buenos Aires,4.5,true
+6,Global Supply,Carlos López,contact@globalsupply.com,+1 577-614-7945,2567 Mar del Plata,3.3,true
+7,FastImport,Juan Pérez,contact@fastimport.com,+1 396-906-8965,108 Córdoba,3.5,true
+8,QualitySource,Carlos López,contact@qualitysource.com,+1 783-641-3590,271 Santa Fe,3.6,true

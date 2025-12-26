@@ -1,0 +1,1001 @@
+order_id,order_number,customer_id,order_date,status,subtotal,discount_percent,shipping_cost,tax_amount,total_amount,payment_method,shipping_method,promotion_id,notes
+1,ORD-20240222-00001,238,2024-02-22,enviado,1720.9,6,270.0,361.39,2249.04,paypal,express,6,Sin notas
+2,ORD-20240411-00002,60,2024-04-11,enviado,5710.06,5,150.0,1199.11,6773.67,bank_transfer,standard,0,Sin notas
+3,ORD-20250503-00003,212,2025-05-03,entregado,4104.14,20,160.0,861.87,4305.18,credit_card,pickup,0,Sin notas
+4,ORD-20241119-00004,22,2024-11-19,procesando,254.52,19,410.0,53.45,669.61,paypal,pickup,0,Sin notas
+5,ORD-20250313-00005,183,2025-03-13,cancelado,4218.32,9,150.0,885.85,4874.52,paypal,same_day,0,Sin notas
+6,ORD-20250919-00006,124,2025-09-19,procesando,1514.22,2,320.0,317.99,2121.93,paypal,pickup,0,Nota del cliente: Envolver para regalo
+7,ORD-20240912-00007,11,2024-09-12,entregado,798.78,0,440.0,167.74,1406.52,credit_card,same_day,5,Sin notas
+8,ORD-20240825-00008,221,2024-08-25,cancelado,3841.94,1,110.0,806.81,4720.33,bank_transfer,standard,0,Sin notas
+9,ORD-20230629-00009,18,2023-06-29,pendiente,1979.19,10,420.0,415.63,2616.9,cash_on_delivery,express,0,Sin notas
+10,ORD-20240608-00010,198,2024-06-08,procesando,4164.63,20,240.0,874.57,4446.27,credit_card,express,0,Sin notas
+11,ORD-20240819-00011,173,2024-08-19,entregado,1423.84,6,40.0,299.01,1677.42,credit_card,pickup,0,Sin notas
+12,ORD-20250901-00012,280,2025-09-01,entregado,1334.9,18,450.0,280.33,1824.95,cash_on_delivery,express,0,Sin notas
+13,ORD-20250228-00013,276,2025-02-28,enviado,2721.14,4,430.0,571.44,3613.73,paypal,standard,0,Sin notas
+14,ORD-20250708-00014,4,2025-07-08,entregado,2589.15,14,30.0,543.72,2800.39,paypal,pickup,0,Sin notas
+15,ORD-20240107-00015,82,2024-01-07,enviado,2550.42,8,470.0,535.59,3351.98,cash_on_delivery,pickup,0,Nota del cliente: Envolver para regalo
+16,ORD-20230311-00016,79,2023-03-11,procesando,3341.61,13,350.0,701.74,3958.94,bank_transfer,same_day,10,Sin notas
+17,ORD-20240315-00017,98,2024-03-15,cancelado,3147.5,14,80.0,660.98,3447.83,debit_card,standard,0,Nota del cliente: Envolver para regalo
+18,ORD-20251205-00018,240,2025-12-05,cancelado,1640.3,1,250.0,344.46,2218.36,debit_card,standard,0,Sin notas
+19,ORD-20230523-00019,332,2023-05-23,enviado,1722.26,11,240.0,361.67,2134.48,bank_transfer,same_day,0,Sin notas
+20,ORD-20251222-00020,103,2025-12-22,entregado,5262.85,7,310.0,1105.2,6309.65,paypal,same_day,0,Sin notas
+21,ORD-20241023-00021,12,2024-10-23,entregado,3598.76,9,320.0,755.74,4350.61,paypal,same_day,8,Sin notas
+22,ORD-20240918-00022,130,2024-09-18,procesando,3022.03,18,420.0,634.63,3532.69,cash_on_delivery,same_day,0,Nota del cliente: Envolver para regalo
+23,ORD-20231121-00023,121,2023-11-21,procesando,2196.19,4,190.0,461.2,2759.54,bank_transfer,pickup,0,Sin notas
+24,ORD-20231207-00024,129,2023-12-07,pendiente,1019.81,10,330.0,214.16,1461.99,credit_card,express,2,Sin notas
+25,ORD-20230626-00025,227,2023-06-26,entregado,1114.82,0,350.0,234.11,1698.93,bank_transfer,same_day,0,Sin notas
+26,ORD-20240912-00026,256,2024-09-12,procesando,1451.16,13,280.0,304.74,1847.25,cash_on_delivery,express,0,Sin notas
+27,ORD-20231001-00027,302,2023-10-01,enviado,3898.73,14,430.0,818.73,4601.64,bank_transfer,pickup,0,Nota del cliente: Envolver para regalo
+28,ORD-20251022-00028,208,2025-10-22,pendiente,5269.98,5,270.0,1106.7,6383.18,debit_card,express,0,Sin notas
+29,ORD-20230306-00029,28,2023-03-06,pendiente,473.28,20,30.0,99.39,508.01,credit_card,same_day,1,Sin notas
+30,ORD-20230724-00030,285,2023-07-24,pendiente,3436.46,17,370.0,721.66,3943.92,cash_on_delivery,same_day,0,Nota del cliente: Llamar antes
+31,ORD-20231028-00031,131,2023-10-28,enviado,1761.27,15,160.0,369.87,2026.95,paypal,same_day,1,Sin notas
+32,ORD-20240505-00032,240,2024-05-05,entregado,1765.44,7,40.0,370.74,2052.6,paypal,same_day,0,Sin notas
+33,ORD-20250624-00033,88,2025-06-24,entregado,3629.52,11,310.0,762.2,4302.47,credit_card,same_day,0,Sin notas
+34,ORD-20241210-00034,276,2024-12-10,cancelado,1087.98,12,130.0,228.48,1315.9,paypal,pickup,0,Sin notas
+35,ORD-20251020-00035,252,2025-10-20,cancelado,776.03,14,290.0,162.97,1120.36,credit_card,pickup,0,Sin notas
+36,ORD-20250703-00036,118,2025-07-03,pendiente,5036.8,17,240.0,1057.73,5478.27,credit_card,pickup,0,Sin notas
+37,ORD-20250826-00037,251,2025-08-26,enviado,5032.29,12,330.0,1056.78,5815.2,paypal,express,0,Sin notas
+38,ORD-20250912-00038,263,2025-09-12,pendiente,2286.48,5,230.0,480.16,2882.32,debit_card,pickup,6,Sin notas
+39,ORD-20241205-00039,25,2024-12-05,entregado,2593.22,17,460.0,544.58,3156.95,debit_card,pickup,0,Sin notas
+40,ORD-20250318-00040,98,2025-03-18,procesando,480.9,6,290.0,100.99,843.04,paypal,same_day,7,Nota del cliente: Dejar en portería
+41,ORD-20230126-00041,52,2023-01-26,entregado,2395.29,0,180.0,503.01,3078.3,bank_transfer,standard,4,Sin notas
+42,ORD-20240323-00042,246,2024-03-23,cancelado,973.29,12,10.0,204.39,1070.89,debit_card,standard,0,Sin notas
+43,ORD-20230417-00043,104,2023-04-17,enviado,2080.15,16,70.0,436.83,2254.16,debit_card,express,9,Sin notas
+44,ORD-20250721-00044,296,2025-07-21,procesando,3687.63,9,150.0,774.4,4280.14,cash_on_delivery,pickup,0,Sin notas
+45,ORD-20240105-00045,260,2024-01-05,cancelado,4025.78,10,460.0,845.41,4928.61,paypal,pickup,0,Nota del cliente: Llamar antes
+46,ORD-20251021-00046,23,2025-10-21,cancelado,1457.19,0,430.0,306.01,2193.2,cash_on_delivery,pickup,0,Sin notas
+47,ORD-20250323-00047,182,2025-03-23,cancelado,1722.33,2,490.0,361.69,2539.57,paypal,standard,0,Nota del cliente: Envolver para regalo
+48,ORD-20250215-00048,251,2025-02-15,procesando,2615.01,5,500.0,549.15,3533.41,cash_on_delivery,express,1,Nota del cliente: Entregar por la tarde
+49,ORD-20250211-00049,255,2025-02-11,enviado,458.38,13,490.0,96.26,985.05,cash_on_delivery,express,0,Sin notas
+50,ORD-20250811-00050,150,2025-08-11,enviado,2347.74,10,410.0,493.03,3016.0,bank_transfer,express,4,Sin notas
+51,ORD-20250726-00051,145,2025-07-26,entregado,4565.5,20,410.0,958.76,5021.16,credit_card,pickup,0,Sin notas
+52,ORD-20230817-00052,303,2023-08-17,pendiente,3466.05,0,380.0,727.87,4573.92,debit_card,express,3,Nota del cliente: Entregar por la tarde
+53,ORD-20231015-00053,284,2023-10-15,procesando,4339.42,7,100.0,911.28,5046.94,bank_transfer,pickup,0,Sin notas
+54,ORD-20251112-00054,316,2025-11-12,pendiente,1124.6,4,410.0,236.17,1725.79,debit_card,standard,8,Sin notas
+55,ORD-20251022-00055,164,2025-10-22,enviado,2049.1,17,470.0,430.31,2601.06,bank_transfer,express,7,Sin notas
+56,ORD-20230105-00056,202,2023-01-05,cancelado,929.28,4,300.0,195.15,1387.26,cash_on_delivery,pickup,0,Sin notas
+57,ORD-20240213-00057,140,2024-02-13,enviado,924.18,18,0.0,194.08,951.91,paypal,standard,0,Sin notas
+58,ORD-20250227-00058,304,2025-02-27,pendiente,1512.34,6,80.0,317.59,1819.19,cash_on_delivery,express,10,Sin notas
+59,ORD-20230127-00059,111,2023-01-27,entregado,1627.85,9,110.0,341.85,1933.19,paypal,standard,0,Sin notas
+60,ORD-20241207-00060,223,2024-12-07,enviado,3355.38,14,70.0,704.63,3660.26,cash_on_delivery,pickup,0,Sin notas
+61,ORD-20230310-00061,296,2023-03-10,cancelado,1936.01,7,290.0,406.56,2497.05,debit_card,pickup,0,Sin notas
+62,ORD-20230113-00062,55,2023-01-13,pendiente,2451.13,17,210.0,514.74,2759.18,debit_card,express,0,Sin notas
+63,ORD-20240822-00063,244,2024-08-22,procesando,2253.72,15,280.0,473.28,2668.94,cash_on_delivery,standard,10,Sin notas
+64,ORD-20230526-00064,266,2023-05-26,pendiente,2499.74,9,340.0,524.95,3139.71,paypal,express,0,Sin notas
+65,ORD-20230211-00065,146,2023-02-11,pendiente,1929.74,11,320.0,405.25,2442.72,cash_on_delivery,same_day,0,Sin notas
+66,ORD-20230519-00066,92,2023-05-19,cancelado,8425.65,20,440.0,1769.39,8949.91,cash_on_delivery,standard,1,Sin notas
+67,ORD-20230405-00067,50,2023-04-05,pendiente,2814.04,18,120.0,590.95,3018.46,cash_on_delivery,express,0,Nota del cliente: Dejar en portería
+68,ORD-20240912-00068,265,2024-09-12,enviado,2883.1,4,380.0,605.45,3753.23,credit_card,express,1,Nota del cliente: Llamar antes
+69,ORD-20231130-00069,189,2023-11-30,entregado,3324.18,1,170.0,698.08,4159.02,cash_on_delivery,express,8,Sin notas
+70,ORD-20231022-00070,334,2023-10-22,entregado,1397.33,16,140.0,293.44,1607.2,credit_card,pickup,0,Sin notas
+71,ORD-20250910-00071,21,2025-09-10,pendiente,3397.06,18,450.0,713.38,3948.97,credit_card,pickup,0,Sin notas
+72,ORD-20251205-00072,37,2025-12-05,cancelado,3423.17,15,420.0,718.87,4048.56,cash_on_delivery,standard,0,Sin notas
+73,ORD-20241027-00073,27,2024-10-27,enviado,805.53,7,220.0,169.16,1138.3,cash_on_delivery,standard,0,Sin notas
+74,ORD-20250320-00074,215,2025-03-20,cancelado,1948.78,17,120.0,409.24,2146.73,bank_transfer,same_day,7,Sin notas
+75,ORD-20240619-00075,101,2024-06-19,procesando,3968.49,11,360.0,833.38,4725.34,bank_transfer,same_day,0,Sin notas
+76,ORD-20250707-00076,57,2025-07-07,pendiente,820.74,12,380.0,172.36,1274.61,bank_transfer,express,0,Sin notas
+77,ORD-20231124-00077,270,2023-11-24,entregado,1024.52,3,450.0,215.15,1658.93,debit_card,same_day,6,Sin notas
+78,ORD-20251008-00078,27,2025-10-08,cancelado,3152.35,4,120.0,661.99,3808.25,paypal,standard,0,Sin notas
+79,ORD-20250807-00079,225,2025-08-07,entregado,1155.92,1,470.0,242.74,1857.1,paypal,same_day,0,Nota del cliente: Dejar en portería
+80,ORD-20250321-00080,129,2025-03-21,procesando,2148.28,15,210.0,451.14,2487.18,debit_card,same_day,0,Sin notas
+81,ORD-20230428-00081,271,2023-04-28,pendiente,3461.87,9,100.0,726.99,3977.29,paypal,standard,0,Sin notas
+82,ORD-20230228-00082,326,2023-02-28,entregado,4061.25,6,120.0,852.86,4790.44,credit_card,pickup,0,Sin notas
+83,ORD-20240109-00083,114,2024-01-09,procesando,4678.92,17,390.0,982.57,5256.07,cash_on_delivery,standard,0,Sin notas
+84,ORD-20230406-00084,172,2023-04-06,pendiente,2207.42,1,80.0,463.56,2728.91,bank_transfer,express,0,Sin notas
+85,ORD-20250407-00085,215,2025-04-07,pendiente,3804.17,5,190.0,798.88,4602.84,bank_transfer,standard,0,Nota del cliente: Entregar por la tarde
+86,ORD-20230729-00086,283,2023-07-29,pendiente,684.08,6,90.0,143.66,876.7,credit_card,express,10,Sin notas
+87,ORD-20251014-00087,114,2025-10-14,enviado,1258.14,11,0.0,264.21,1383.95,debit_card,express,0,Sin notas
+88,ORD-20240905-00088,7,2024-09-05,procesando,2927.72,0,430.0,614.82,3972.54,cash_on_delivery,standard,1,Sin notas
+89,ORD-20250622-00089,259,2025-06-22,pendiente,3755.53,17,190.0,788.66,4095.75,bank_transfer,same_day,0,Sin notas
+90,ORD-20230130-00090,159,2023-01-30,enviado,2344.77,5,140.0,492.4,2859.93,paypal,pickup,0,Sin notas
+91,ORD-20250913-00091,93,2025-09-13,cancelado,4124.01,15,340.0,866.04,4711.45,paypal,pickup,0,Sin notas
+92,ORD-20240801-00092,125,2024-08-01,pendiente,866.88,11,440.0,182.04,1393.56,bank_transfer,pickup,0,Sin notas
+93,ORD-20231122-00093,130,2023-11-22,enviado,1967.09,0,430.0,413.09,2810.18,credit_card,standard,0,Sin notas
+94,ORD-20230103-00094,151,2023-01-03,entregado,4168.26,5,410.0,875.33,5245.18,bank_transfer,same_day,0,Sin notas
+95,ORD-20240627-00095,305,2024-06-27,entregado,1657.04,19,450.0,347.98,2140.18,paypal,standard,0,Nota del cliente: Dejar en portería
+96,ORD-20251112-00096,57,2025-11-12,entregado,1602.23,16,200.0,336.47,1882.34,cash_on_delivery,pickup,7,Sin notas
+97,ORD-20250902-00097,24,2025-09-02,procesando,597.91,15,270.0,125.56,903.78,cash_on_delivery,standard,0,Sin notas
+98,ORD-20251024-00098,134,2025-10-24,entregado,2168.35,11,40.0,455.35,2425.18,cash_on_delivery,same_day,0,Sin notas
+99,ORD-20231004-00099,68,2023-10-04,procesando,1152.39,12,430.0,242.0,1686.1,debit_card,express,0,Sin notas
+100,ORD-20250519-00100,119,2025-05-19,enviado,730.0,16,210.0,153.3,976.5,debit_card,standard,10,Sin notas
+101,ORD-20240616-00101,146,2024-06-16,cancelado,1581.9,3,260.0,332.2,2126.64,debit_card,express,0,Sin notas
+102,ORD-20230427-00102,261,2023-04-27,pendiente,3953.16,13,340.0,830.16,4609.41,cash_on_delivery,express,0,Nota del cliente: Envolver para regalo
+103,ORD-20250923-00103,253,2025-09-23,enviado,3063.91,12,250.0,643.42,3589.66,cash_on_delivery,pickup,1,Sin notas
+104,ORD-20250721-00104,130,2025-07-21,entregado,4217.75,10,110.0,885.73,4791.71,cash_on_delivery,pickup,9,Sin notas
+105,ORD-20240502-00105,292,2024-05-02,procesando,3423.55,0,400.0,718.95,4542.5,credit_card,same_day,0,Sin notas
+106,ORD-20231108-00106,302,2023-11-08,enviado,1794.74,15,440.0,376.9,2342.43,debit_card,standard,7,Sin notas
+107,ORD-20230911-00107,93,2023-09-11,cancelado,2962.04,0,180.0,622.03,3764.07,debit_card,standard,0,Nota del cliente: Entregar por la tarde
+108,ORD-20250312-00108,58,2025-03-12,cancelado,545.66,14,320.0,114.59,903.86,cash_on_delivery,same_day,4,Sin notas
+109,ORD-20250525-00109,44,2025-05-25,cancelado,756.6,6,200.0,158.89,1070.09,debit_card,express,0,Sin notas
+110,ORD-20241201-00110,320,2024-12-01,enviado,406.55,17,20.0,85.38,442.82,debit_card,same_day,0,Sin notas
+111,ORD-20251126-00111,126,2025-11-26,pendiente,107.12,6,430.0,22.5,553.19,paypal,same_day,0,Sin notas
+112,ORD-20250627-00112,302,2025-06-27,enviado,1207.07,4,430.0,253.48,1842.27,bank_transfer,standard,8,Sin notas
+113,ORD-20231120-00113,238,2023-11-20,pendiente,1940.28,7,180.0,407.46,2391.92,paypal,same_day,0,Sin notas
+114,ORD-20231007-00114,228,2023-10-07,procesando,2657.74,1,220.0,558.13,3409.29,cash_on_delivery,standard,0,Sin notas
+115,ORD-20251216-00115,35,2025-12-16,cancelado,1033.52,7,260.0,217.04,1438.21,bank_transfer,pickup,0,Sin notas
+116,ORD-20241109-00116,283,2024-11-09,entregado,5977.95,10,480.0,1255.37,7115.53,credit_card,standard,3,Sin notas
+117,ORD-20231118-00117,126,2023-11-18,enviado,702.28,6,0.0,147.48,807.62,paypal,standard,0,Sin notas
+118,ORD-20241015-00118,67,2024-10-15,pendiente,4316.38,4,440.0,906.44,5490.16,cash_on_delivery,same_day,1,Sin notas
+119,ORD-20230904-00119,133,2023-09-04,cancelado,1324.88,20,320.0,278.22,1658.12,bank_transfer,express,0,Sin notas
+120,ORD-20241124-00120,104,2024-11-24,pendiente,4961.89,16,40.0,1042.0,5249.99,paypal,express,0,Sin notas
+121,ORD-20231016-00121,169,2023-10-16,enviado,5287.52,1,190.0,1110.38,6535.02,cash_on_delivery,pickup,0,Sin notas
+122,ORD-20240730-00122,66,2024-07-30,cancelado,6275.44,9,380.0,1317.84,7408.49,cash_on_delivery,pickup,0,Sin notas
+123,ORD-20240205-00123,74,2024-02-05,enviado,2085.78,20,140.0,438.01,2246.63,paypal,express,0,Sin notas
+124,ORD-20251008-00124,247,2025-10-08,entregado,6375.33,11,440.0,1338.82,7452.86,cash_on_delivery,pickup,0,Sin notas
+125,ORD-20251003-00125,287,2025-10-03,entregado,2765.35,3,360.0,580.72,3623.11,bank_transfer,same_day,0,Sin notas
+126,ORD-20250627-00126,307,2025-06-27,cancelado,3908.75,9,110.0,820.84,4487.8,cash_on_delivery,pickup,0,Sin notas
+127,ORD-20230512-00127,99,2023-05-12,pendiente,1286.11,10,490.0,270.08,1917.58,credit_card,standard,0,Sin notas
+128,ORD-20240621-00128,334,2024-06-21,cancelado,2302.89,19,280.0,483.61,2628.95,credit_card,standard,0,Nota del cliente: Dejar en portería
+129,ORD-20251122-00129,36,2025-11-22,cancelado,768.39,14,420.0,161.36,1242.18,paypal,express,5,Sin notas
+130,ORD-20241028-00130,30,2024-10-28,pendiente,362.66,16,190.0,76.16,570.79,bank_transfer,standard,5,Nota del cliente: Llamar antes
+131,ORD-20250206-00131,321,2025-02-06,procesando,2123.88,8,60.0,446.01,2459.98,cash_on_delivery,standard,8,Sin notas
+132,ORD-20241212-00132,306,2024-12-12,pendiente,1363.5,11,420.0,286.34,1919.86,bank_transfer,standard,0,Nota del cliente: Dejar en portería
+133,ORD-20250809-00133,41,2025-08-09,enviado,1945.35,18,250.0,408.52,2253.71,bank_transfer,same_day,0,Sin notas
+134,ORD-20240516-00134,2,2024-05-16,cancelado,1231.24,17,430.0,258.56,1710.49,cash_on_delivery,express,0,Sin notas
+135,ORD-20230217-00135,38,2023-02-17,pendiente,685.77,18,290.0,144.01,996.34,credit_card,same_day,7,Nota del cliente: Entregar por la tarde
+136,ORD-20230315-00136,75,2023-03-15,pendiente,4560.43,3,160.0,957.69,5541.31,paypal,pickup,10,Sin notas
+137,ORD-20250125-00137,47,2025-01-25,procesando,4058.4,9,360.0,852.26,4905.4,credit_card,pickup,0,Nota del cliente: Llamar antes
+138,ORD-20231120-00138,98,2023-11-20,cancelado,2113.55,3,420.0,443.85,2913.99,cash_on_delivery,same_day,0,Sin notas
+139,ORD-20251014-00139,58,2025-10-14,pendiente,4030.46,2,390.0,846.4,5186.25,bank_transfer,express,10,Sin notas
+140,ORD-20251028-00140,272,2025-10-28,cancelado,1982.18,5,340.0,416.26,2639.33,paypal,pickup,0,Sin notas
+141,ORD-20230522-00141,285,2023-05-22,pendiente,2062.88,8,270.0,433.2,2601.05,cash_on_delivery,express,0,Sin notas
+142,ORD-20250724-00142,163,2025-07-24,procesando,1280.65,10,250.0,268.94,1671.53,bank_transfer,standard,0,Sin notas
+143,ORD-20251210-00143,123,2025-12-10,entregado,1312.44,20,170.0,275.61,1495.56,credit_card,same_day,0,Sin notas
+144,ORD-20240803-00144,189,2024-08-03,entregado,2122.68,10,350.0,445.76,2706.17,cash_on_delivery,same_day,8,Sin notas
+145,ORD-20250318-00145,90,2025-03-18,procesando,2035.37,4,30.0,427.43,2411.39,credit_card,express,0,Sin notas
+146,ORD-20240613-00146,315,2024-06-13,entregado,1888.67,10,400.0,396.62,2496.42,bank_transfer,standard,0,Sin notas
+147,ORD-20251220-00147,326,2025-12-20,entregado,3270.81,7,330.0,686.87,4058.72,bank_transfer,pickup,0,Sin notas
+148,ORD-20241005-00148,204,2024-10-05,procesando,2693.62,5,490.0,565.66,3614.6,paypal,same_day,0,Sin notas
+149,ORD-20240521-00149,208,2024-05-21,enviado,2649.74,1,200.0,556.45,3379.69,paypal,same_day,3,Sin notas
+150,ORD-20250723-00150,113,2025-07-23,procesando,1812.0,0,480.0,380.52,2672.52,credit_card,standard,0,Sin notas
+151,ORD-20230128-00151,86,2023-01-28,entregado,2544.18,0,410.0,534.28,3488.46,bank_transfer,standard,0,Sin notas
+152,ORD-20241108-00152,270,2024-11-08,cancelado,6400.18,4,190.0,1344.04,7678.21,paypal,pickup,10,Sin notas
+153,ORD-20240411-00153,178,2024-04-11,enviado,3426.4,13,50.0,719.54,3750.51,bank_transfer,same_day,6,Sin notas
+154,ORD-20251009-00154,153,2025-10-09,pendiente,813.1,17,200.0,170.75,1045.62,bank_transfer,express,0,Sin notas
+155,ORD-20240916-00155,193,2024-09-16,entregado,1071.04,10,240.0,224.92,1428.86,debit_card,express,0,Sin notas
+156,ORD-20231127-00156,21,2023-11-27,cancelado,409.3,18,480.0,85.95,901.58,debit_card,pickup,0,Sin notas
+157,ORD-20230223-00157,213,2023-02-23,enviado,1640.25,3,30.0,344.45,1965.49,debit_card,same_day,0,Sin notas
+158,ORD-20240921-00158,45,2024-09-21,cancelado,1620.63,14,130.0,340.33,1864.07,credit_card,express,0,Sin notas
+159,ORD-20240824-00159,232,2024-08-24,enviado,2145.34,4,70.0,450.52,2580.05,bank_transfer,pickup,8,Nota del cliente: Dejar en portería
+160,ORD-20240727-00160,67,2024-07-27,procesando,3848.82,12,130.0,808.25,4325.21,debit_card,same_day,0,Sin notas
+161,ORD-20230227-00161,304,2023-02-27,enviado,2312.14,1,210.0,485.55,2984.57,debit_card,same_day,0,Nota del cliente: Llamar antes
+162,ORD-20250706-00162,28,2025-07-06,enviado,3187.22,11,340.0,669.32,3845.95,bank_transfer,express,0,Sin notas
+163,ORD-20250205-00163,78,2025-02-05,cancelado,1516.76,3,430.0,318.52,2219.78,credit_card,pickup,0,Sin notas
+164,ORD-20250108-00164,95,2025-01-08,enviado,3374.65,2,110.0,708.68,4125.84,credit_card,standard,0,Nota del cliente: Llamar antes
+165,ORD-20250111-00165,150,2025-01-11,pendiente,3854.82,18,100.0,809.51,4070.46,cash_on_delivery,pickup,0,Sin notas
+166,ORD-20230118-00166,235,2023-01-18,pendiente,2741.46,13,10.0,575.71,2970.78,credit_card,express,2,Sin notas
+167,ORD-20250114-00167,286,2025-01-14,pendiente,1951.78,18,380.0,409.87,2390.33,credit_card,same_day,0,Sin notas
+168,ORD-20240329-00168,48,2024-03-29,entregado,1638.97,12,160.0,344.18,1946.47,debit_card,express,0,Sin notas
+169,ORD-20230518-00169,156,2023-05-18,pendiente,3479.74,11,470.0,730.75,4297.72,bank_transfer,express,0,Nota del cliente: Llamar antes
+170,ORD-20251117-00170,43,2025-11-17,enviado,2837.29,7,20.0,595.83,3254.51,cash_on_delivery,pickup,8,Sin notas
+171,ORD-20231012-00171,25,2023-10-12,cancelado,2406.39,15,160.0,505.34,2710.77,credit_card,standard,4,Sin notas
+172,ORD-20250226-00172,307,2025-02-26,enviado,1858.68,10,220.0,390.32,2283.13,bank_transfer,express,0,Sin notas
+173,ORD-20250519-00173,334,2025-05-19,enviado,3966.33,10,60.0,832.93,4462.63,bank_transfer,same_day,0,Sin notas
+174,ORD-20240420-00174,74,2024-04-20,enviado,1555.27,5,270.0,326.61,2074.12,credit_card,standard,0,Sin notas
+175,ORD-20240516-00175,310,2024-05-16,enviado,551.76,13,130.0,115.87,725.9,debit_card,pickup,0,Sin notas
+176,ORD-20230131-00176,13,2023-01-31,entregado,6566.43,3,360.0,1378.95,8108.39,paypal,standard,4,Sin notas
+177,ORD-20231010-00177,248,2023-10-10,procesando,1365.31,5,420.0,286.72,2003.76,bank_transfer,pickup,4,Sin notas
+178,ORD-20240114-00178,67,2024-01-14,pendiente,1075.84,6,40.0,225.93,1277.22,debit_card,express,0,Sin notas
+179,ORD-20251202-00179,293,2025-12-02,pendiente,4803.76,5,490.0,1008.79,6062.36,credit_card,express,1,Sin notas
+180,ORD-20251224-00180,323,2025-12-24,cancelado,463.39,7,100.0,97.31,628.26,paypal,pickup,0,Sin notas
+181,ORD-20241111-00181,24,2024-11-11,pendiente,2257.09,16,430.0,473.99,2799.95,credit_card,express,0,Sin notas
+182,ORD-20241206-00182,178,2024-12-06,procesando,1618.93,1,220.0,339.98,2162.72,credit_card,express,0,Sin notas
+183,ORD-20250719-00183,35,2025-07-19,procesando,1726.99,4,180.0,362.67,2200.58,credit_card,standard,0,Sin notas
+184,ORD-20240928-00184,3,2024-09-28,procesando,5932.17,9,480.0,1245.76,7124.03,bank_transfer,express,0,Sin notas
+185,ORD-20230807-00185,49,2023-08-07,entregado,397.23,15,370.0,83.42,791.07,credit_card,express,0,Sin notas
+186,ORD-20240308-00186,158,2024-03-08,procesando,61.7,15,30.0,12.96,95.41,debit_card,standard,0,Sin notas
+187,ORD-20251001-00187,210,2025-10-01,entregado,1600.31,16,480.0,336.07,2160.33,cash_on_delivery,same_day,0,Sin notas
+188,ORD-20250507-00188,268,2025-05-07,cancelado,6589.45,8,340.0,1383.78,7786.07,bank_transfer,pickup,0,Sin notas
+189,ORD-20240731-00189,193,2024-07-31,pendiente,3672.62,14,140.0,771.25,4069.7,bank_transfer,standard,0,Nota del cliente: Llamar antes
+190,ORD-20230817-00190,188,2023-08-17,cancelado,1116.25,7,110.0,234.41,1382.52,debit_card,pickup,3,Sin notas
+191,ORD-20230222-00191,249,2023-02-22,entregado,3944.98,14,130.0,828.45,4351.13,credit_card,standard,0,Sin notas
+192,ORD-20250109-00192,208,2025-01-09,enviado,6178.47,15,60.0,1297.48,6609.18,credit_card,express,9,Sin notas
+193,ORD-20250829-00193,170,2025-08-29,pendiente,1725.86,2,450.0,362.43,2503.77,bank_transfer,pickup,9,Sin notas
+194,ORD-20231002-00194,129,2023-10-02,procesando,1851.14,1,10.0,388.74,2231.37,debit_card,pickup,1,Sin notas
+195,ORD-20230101-00195,127,2023-01-01,entregado,593.46,5,220.0,124.63,908.42,paypal,same_day,0,Sin notas
+196,ORD-20250710-00196,129,2025-07-10,entregado,3823.82,12,420.0,803.0,4587.96,credit_card,pickup,0,Nota del cliente: Envolver para regalo
+197,ORD-20250111-00197,275,2025-01-11,entregado,1222.48,10,350.0,256.72,1706.95,credit_card,express,0,Sin notas
+198,ORD-20240330-00198,73,2024-03-30,enviado,4254.05,4,490.0,893.35,5467.24,debit_card,standard,0,Nota del cliente: Llamar antes
+199,ORD-20250209-00199,94,2025-02-09,procesando,2537.63,11,470.0,532.9,3261.39,bank_transfer,standard,4,Sin notas
+200,ORD-20251211-00200,244,2025-12-11,enviado,145.53,20,250.0,30.56,396.98,cash_on_delivery,pickup,0,Nota del cliente: Dejar en portería
+201,ORD-20250805-00201,217,2025-08-05,pendiente,2431.93,1,190.0,510.71,3108.32,bank_transfer,standard,0,Sin notas
+202,ORD-20230830-00202,166,2023-08-30,enviado,1670.96,18,340.0,350.9,2061.09,bank_transfer,same_day,0,Nota del cliente: Dejar en portería
+203,ORD-20231218-00203,275,2023-12-18,pendiente,588.15,9,410.0,123.51,1068.73,credit_card,same_day,0,Sin notas
+204,ORD-20251225-00204,160,2025-12-25,procesando,4426.57,16,390.0,929.58,5037.9,bank_transfer,same_day,0,Sin notas
+205,ORD-20240929-00205,136,2024-09-29,cancelado,4604.02,13,140.0,966.84,5112.34,bank_transfer,express,0,Sin notas
+206,ORD-20250719-00206,220,2025-07-19,entregado,1958.33,8,80.0,411.25,2292.91,cash_on_delivery,express,0,Sin notas
+207,ORD-20240908-00207,137,2024-09-08,pendiente,1481.59,18,10.0,311.13,1536.03,bank_transfer,express,0,Sin notas
+208,ORD-20250424-00208,333,2025-04-24,enviado,90.85,5,370.0,19.08,475.39,credit_card,pickup,0,Sin notas
+209,ORD-20240712-00209,137,2024-07-12,cancelado,4152.33,5,320.0,871.99,5136.7,credit_card,express,0,Sin notas
+210,ORD-20250724-00210,321,2025-07-24,pendiente,1297.16,10,280.0,272.4,1719.84,paypal,standard,6,Sin notas
+211,ORD-20250707-00211,44,2025-07-07,enviado,2132.7,14,120.0,447.87,2401.99,bank_transfer,same_day,0,Nota del cliente: Llamar antes
+212,ORD-20231011-00212,151,2023-10-11,procesando,1860.35,16,150.0,390.67,2103.36,cash_on_delivery,express,7,Sin notas
+213,ORD-20231124-00213,148,2023-11-24,enviado,237.3,5,40.0,49.83,315.27,cash_on_delivery,pickup,0,Nota del cliente: Dejar en portería
+214,ORD-20240518-00214,196,2024-05-18,entregado,2840.29,8,180.0,596.46,3389.53,paypal,standard,0,Sin notas
+215,ORD-20250829-00215,27,2025-08-29,pendiente,1821.59,7,360.0,382.53,2436.61,bank_transfer,standard,0,Sin notas
+216,ORD-20230815-00216,238,2023-08-15,procesando,63.02,2,470.0,13.23,544.99,credit_card,pickup,0,Sin notas
+217,ORD-20240731-00217,51,2024-07-31,enviado,3916.88,6,430.0,822.54,4934.41,bank_transfer,pickup,9,Sin notas
+218,ORD-20230715-00218,60,2023-07-15,entregado,3161.67,14,340.0,663.95,3722.99,debit_card,express,0,Sin notas
+219,ORD-20240214-00219,166,2024-02-14,entregado,3525.65,0,290.0,740.39,4556.04,credit_card,same_day,0,Nota del cliente: Entregar por la tarde
+220,ORD-20250714-00220,237,2025-07-14,cancelado,3250.45,18,160.0,682.59,3507.96,debit_card,express,0,Nota del cliente: Entregar por la tarde
+221,ORD-20231214-00221,172,2023-12-14,procesando,802.61,12,360.0,168.55,1234.85,paypal,pickup,0,Sin notas
+222,ORD-20240830-00222,221,2024-08-30,pendiente,2443.85,9,200.0,513.21,2937.11,cash_on_delivery,pickup,4,Sin notas
+223,ORD-20250110-00223,32,2025-01-10,pendiente,607.14,3,170.0,127.5,886.43,credit_card,standard,0,Sin notas
+224,ORD-20240710-00224,90,2024-07-10,pendiente,748.14,16,310.0,157.11,1095.55,paypal,express,0,Sin notas
+225,ORD-20240704-00225,187,2024-07-04,entregado,4759.04,4,180.0,999.4,5748.08,credit_card,pickup,1,Sin notas
+226,ORD-20250806-00226,49,2025-08-06,enviado,603.4,15,360.0,126.71,999.6,paypal,express,0,Sin notas
+227,ORD-20251018-00227,28,2025-10-18,pendiente,2811.28,18,350.0,590.37,3245.62,cash_on_delivery,express,0,Sin notas
+228,ORD-20250219-00228,143,2025-02-19,pendiente,6280.2,5,490.0,1318.84,7775.03,bank_transfer,express,0,Sin notas
+229,ORD-20240602-00229,247,2024-06-02,pendiente,4516.97,10,180.0,948.56,5193.83,bank_transfer,express,0,Sin notas
+230,ORD-20250716-00230,284,2025-07-16,entregado,1921.9,20,440.0,403.6,2381.12,debit_card,standard,0,Nota del cliente: Envolver para regalo
+231,ORD-20240815-00231,165,2024-08-15,entregado,1460.85,19,390.0,306.78,1880.07,paypal,express,4,Sin notas
+232,ORD-20230904-00232,14,2023-09-04,enviado,1062.47,4,370.0,223.12,1613.09,cash_on_delivery,same_day,0,Sin notas
+233,ORD-20251005-00233,31,2025-10-05,cancelado,4376.74,10,330.0,919.12,5188.19,paypal,same_day,3,Sin notas
+234,ORD-20250701-00234,185,2025-07-01,cancelado,3116.66,1,70.0,654.5,3809.99,credit_card,pickup,0,Sin notas
+235,ORD-20240311-00235,214,2024-03-11,cancelado,1628.44,17,190.0,341.97,1883.58,debit_card,pickup,8,Sin notas
+236,ORD-20240512-00236,314,2024-05-12,procesando,5365.05,2,160.0,1126.66,6544.41,bank_transfer,standard,0,Sin notas
+237,ORD-20240601-00237,55,2024-06-01,entregado,2516.14,3,210.0,528.39,3179.05,cash_on_delivery,pickup,0,Sin notas
+238,ORD-20230225-00238,4,2023-02-25,enviado,3218.26,15,30.0,675.83,3441.35,bank_transfer,same_day,0,Nota del cliente: Envolver para regalo
+239,ORD-20230204-00239,258,2023-02-04,procesando,3067.09,6,420.0,644.09,3947.15,debit_card,standard,0,Sin notas
+240,ORD-20230413-00240,302,2023-04-13,pendiente,4729.89,3,500.0,993.28,6081.27,credit_card,express,0,Sin notas
+241,ORD-20231102-00241,44,2023-11-02,pendiente,1891.75,8,180.0,397.27,2317.68,credit_card,pickup,0,Sin notas
+242,ORD-20250330-00242,208,2025-03-30,pendiente,2754.91,9,120.0,578.53,3205.5,paypal,express,0,Sin notas
+243,ORD-20240515-00243,198,2024-05-15,pendiente,6085.89,1,30.0,1278.04,7333.07,credit_card,standard,0,Sin notas
+244,ORD-20251208-00244,45,2025-12-08,cancelado,330.27,19,120.0,69.36,456.88,paypal,same_day,0,Sin notas
+245,ORD-20240815-00245,292,2024-08-15,cancelado,2044.44,14,200.0,429.33,2387.55,bank_transfer,standard,1,Sin notas
+246,ORD-20240605-00246,4,2024-06-05,enviado,401.66,4,240.0,84.35,709.94,credit_card,pickup,0,Nota del cliente: Entregar por la tarde
+247,ORD-20250601-00247,100,2025-06-01,cancelado,2942.62,11,0.0,617.95,3236.88,bank_transfer,pickup,0,Nota del cliente: Entregar por la tarde
+248,ORD-20241015-00248,186,2024-10-15,entregado,2087.49,7,50.0,438.37,2429.74,debit_card,pickup,0,Sin notas
+249,ORD-20240207-00249,126,2024-02-07,entregado,1986.08,11,400.0,417.08,2584.69,credit_card,same_day,0,Sin notas
+250,ORD-20231118-00250,282,2023-11-18,pendiente,1008.8,12,300.0,211.85,1399.59,debit_card,standard,0,Sin notas
+251,ORD-20230129-00251,150,2023-01-29,pendiente,2810.55,20,440.0,590.22,3278.66,credit_card,express,0,Sin notas
+252,ORD-20250815-00252,194,2025-08-15,entregado,2929.0,15,350.0,615.09,3454.74,cash_on_delivery,express,8,Sin notas
+253,ORD-20230825-00253,39,2023-08-25,pendiente,3207.33,20,480.0,673.54,3719.4,paypal,same_day,3,Sin notas
+254,ORD-20231128-00254,319,2023-11-28,entregado,608.0,18,80.0,127.68,706.24,debit_card,same_day,0,Sin notas
+255,ORD-20240109-00255,25,2024-01-09,entregado,2310.75,6,490.0,485.26,3147.37,credit_card,express,1,Nota del cliente: Dejar en portería
+256,ORD-20240517-00256,187,2024-05-17,entregado,806.67,8,380.0,169.4,1291.54,credit_card,pickup,10,Sin notas
+257,ORD-20230205-00257,14,2023-02-05,entregado,2515.19,11,460.0,528.19,3226.71,debit_card,express,10,Sin notas
+258,ORD-20250723-00258,206,2025-07-23,procesando,4477.1,18,170.0,940.19,4781.41,paypal,same_day,3,Sin notas
+259,ORD-20240307-00259,316,2024-03-07,cancelado,3330.16,12,330.0,699.33,3959.87,cash_on_delivery,same_day,0,Sin notas
+260,ORD-20231204-00260,165,2023-12-04,pendiente,2323.2,17,10.0,487.87,2426.13,cash_on_delivery,same_day,0,Sin notas
+261,ORD-20240131-00261,145,2024-01-31,entregado,671.8,4,10.0,141.08,796.01,cash_on_delivery,express,0,Sin notas
+262,ORD-20231026-00262,266,2023-10-26,cancelado,3200.94,7,320.0,672.2,3969.07,credit_card,same_day,0,Sin notas
+263,ORD-20240621-00263,105,2024-06-21,pendiente,3146.66,4,320.0,660.8,4001.59,cash_on_delivery,standard,0,Sin notas
+264,ORD-20240312-00264,286,2024-03-12,enviado,2690.87,14,200.0,565.08,3079.23,cash_on_delivery,express,0,Sin notas
+265,ORD-20240117-00265,16,2024-01-17,pendiente,3105.07,18,160.0,652.06,3358.22,cash_on_delivery,same_day,0,Sin notas
+266,ORD-20231007-00266,303,2023-10-07,entregado,3440.56,10,300.0,722.52,4119.02,debit_card,pickup,8,Sin notas
+267,ORD-20240607-00267,205,2024-06-07,procesando,4413.68,12,260.0,926.87,5070.91,debit_card,same_day,7,Sin notas
+268,ORD-20230210-00268,152,2023-02-10,procesando,2948.55,13,330.0,619.2,3514.44,paypal,pickup,0,Nota del cliente: Llamar antes
+269,ORD-20250409-00269,12,2025-04-09,procesando,2553.58,4,270.0,536.25,3257.69,debit_card,pickup,0,Sin notas
+270,ORD-20240216-00270,321,2024-02-16,cancelado,2551.49,11,340.0,535.81,3146.64,debit_card,standard,0,Sin notas
+271,ORD-20230223-00271,191,2023-02-23,cancelado,3470.56,4,370.0,728.82,4430.56,cash_on_delivery,express,0,Sin notas
+272,ORD-20250714-00272,165,2025-07-14,procesando,1381.72,19,10.0,290.16,1419.35,paypal,pickup,1,Sin notas
+273,ORD-20240409-00273,60,2024-04-09,pendiente,868.54,7,170.0,182.39,1160.13,credit_card,same_day,0,Nota del cliente: Llamar antes
+274,ORD-20230122-00274,299,2023-01-22,entregado,2500.58,12,120.0,525.12,2845.63,cash_on_delivery,standard,7,Nota del cliente: Llamar antes
+275,ORD-20250411-00275,147,2025-04-11,pendiente,1625.83,20,290.0,341.42,1932.08,bank_transfer,same_day,2,Sin notas
+276,ORD-20250428-00276,60,2025-04-28,pendiente,4797.34,8,320.0,1007.44,5740.99,paypal,standard,0,Nota del cliente: Llamar antes
+277,ORD-20250326-00277,138,2025-03-26,entregado,3327.86,1,100.0,698.85,4093.43,bank_transfer,standard,4,Sin notas
+278,ORD-20230930-00278,99,2023-09-30,cancelado,1046.9,8,350.0,219.85,1533.0,credit_card,same_day,0,Sin notas
+279,ORD-20240610-00279,131,2024-06-10,procesando,1103.55,8,10.0,231.75,1257.02,credit_card,standard,0,Nota del cliente: Entregar por la tarde
+280,ORD-20240808-00280,8,2024-08-08,procesando,2186.65,6,470.0,459.2,2984.65,debit_card,express,0,Sin notas
+281,ORD-20230323-00281,205,2023-03-23,pendiente,1893.13,9,400.0,397.56,2520.31,debit_card,same_day,0,Sin notas
+282,ORD-20231027-00282,70,2023-10-27,pendiente,2857.0,15,470.0,599.97,3498.42,credit_card,standard,0,Sin notas
+283,ORD-20231215-00283,80,2023-12-15,procesando,252.94,16,120.0,53.12,385.59,paypal,pickup,0,Sin notas
+284,ORD-20230809-00284,262,2023-08-09,procesando,2595.29,1,340.0,545.01,3454.35,debit_card,standard,0,Sin notas
+285,ORD-20230731-00285,179,2023-07-31,pendiente,3805.78,17,260.0,799.21,4218.01,debit_card,standard,5,Sin notas
+286,ORD-20250817-00286,179,2025-08-17,enviado,2748.36,12,310.0,577.16,3305.72,paypal,express,4,Sin notas
+287,ORD-20240130-00287,32,2024-01-30,entregado,979.66,20,320.0,205.73,1309.46,debit_card,standard,0,Sin notas
+288,ORD-20240803-00288,129,2024-08-03,pendiente,4151.42,18,390.0,871.8,4665.96,paypal,same_day,0,Sin notas
+289,ORD-20251025-00289,150,2025-10-25,pendiente,110.28,15,220.0,23.16,336.9,credit_card,pickup,0,Sin notas
+290,ORD-20231115-00290,307,2023-11-15,enviado,1393.92,15,220.0,292.72,1697.55,credit_card,same_day,0,Sin notas
+291,ORD-20241123-00291,226,2024-11-23,enviado,1577.25,4,500.0,331.22,2345.38,credit_card,standard,0,Sin notas
+292,ORD-20251027-00292,168,2025-10-27,pendiente,176.22,7,470.0,37.01,670.89,paypal,express,0,Sin notas
+293,ORD-20230321-00293,308,2023-03-21,pendiente,2389.6,11,20.0,501.82,2648.56,paypal,same_day,0,Sin notas
+294,ORD-20240412-00294,105,2024-04-12,enviado,687.5,6,500.0,144.38,1290.63,debit_card,express,10,Sin notas
+295,ORD-20250614-00295,243,2025-06-14,procesando,3952.02,16,30.0,829.92,4179.62,debit_card,pickup,9,Sin notas
+296,ORD-20241117-00296,132,2024-11-17,cancelado,3564.83,5,180.0,748.61,4315.2,credit_card,express,0,Sin notas
+297,ORD-20250714-00297,111,2025-07-14,pendiente,3863.75,4,460.0,811.39,4980.59,credit_card,standard,3,Sin notas
+298,ORD-20250421-00298,290,2025-04-21,cancelado,1717.71,12,200.0,360.72,2072.3,cash_on_delivery,same_day,0,Sin notas
+299,ORD-20251219-00299,30,2025-12-19,pendiente,3168.75,6,300.0,665.44,3944.07,credit_card,pickup,0,Sin notas
+300,ORD-20240709-00300,136,2024-07-09,procesando,256.13,2,400.0,53.79,704.8,credit_card,express,0,Sin notas
+301,ORD-20240331-00301,323,2024-03-31,pendiente,474.6,4,220.0,99.67,775.29,credit_card,standard,0,Nota del cliente: Envolver para regalo
+302,ORD-20230929-00302,95,2023-09-29,procesando,1978.46,13,210.0,415.48,2346.74,cash_on_delivery,express,7,Sin notas
+303,ORD-20251020-00303,50,2025-10-20,cancelado,3205.9,2,500.0,673.24,4315.02,bank_transfer,express,0,Sin notas
+304,ORD-20241106-00304,13,2024-11-06,cancelado,123.4,9,310.0,25.91,448.2,cash_on_delivery,pickup,0,Sin notas
+305,ORD-20241006-00305,222,2024-10-06,enviado,4367.62,8,390.0,917.2,5325.41,bank_transfer,pickup,0,Sin notas
+306,ORD-20230430-00306,166,2023-04-30,cancelado,2745.5,19,460.0,576.56,3260.42,cash_on_delivery,same_day,0,Sin notas
+307,ORD-20250513-00307,230,2025-05-13,enviado,3176.72,2,10.0,667.11,3790.3,paypal,pickup,0,Sin notas
+308,ORD-20250907-00308,6,2025-09-07,procesando,3886.83,15,30.0,816.23,4150.04,cash_on_delivery,pickup,0,Sin notas
+309,ORD-20240118-00309,274,2024-01-18,cancelado,2103.3,16,160.0,441.69,2368.46,debit_card,pickup,0,Sin notas
+310,ORD-20230329-00310,183,2023-03-29,pendiente,3970.5,9,320.0,833.81,4766.97,cash_on_delivery,express,0,Sin notas
+311,ORD-20250719-00311,254,2025-07-19,procesando,961.8,8,60.0,201.98,1146.84,debit_card,express,0,Sin notas
+312,ORD-20250726-00312,197,2025-07-26,cancelado,512.26,17,290.0,107.57,822.75,credit_card,express,0,Nota del cliente: Llamar antes
+313,ORD-20230323-00313,98,2023-03-23,enviado,2143.48,12,390.0,450.13,2726.39,debit_card,standard,0,Sin notas
+314,ORD-20240718-00314,9,2024-07-18,cancelado,803.43,4,40.0,168.72,980.01,cash_on_delivery,express,0,Sin notas
+315,ORD-20230512-00315,299,2023-05-12,entregado,4825.89,10,490.0,1013.44,5846.74,debit_card,pickup,0,Sin notas
+316,ORD-20241119-00316,65,2024-11-19,cancelado,4252.27,4,450.0,892.98,5425.16,debit_card,standard,0,Sin notas
+317,ORD-20240811-00317,187,2024-08-11,pendiente,3878.56,14,330.0,814.5,4480.06,cash_on_delivery,same_day,0,Nota del cliente: Dejar en portería
+318,ORD-20240729-00318,87,2024-07-29,procesando,4782.1,9,250.0,1004.24,5605.95,cash_on_delivery,pickup,5,Nota del cliente: Dejar en portería
+319,ORD-20241221-00319,99,2024-12-21,pendiente,1717.08,2,440.0,360.59,2483.33,paypal,express,0,Sin notas
+320,ORD-20241126-00320,182,2024-11-26,entregado,2641.41,6,40.0,554.7,3077.63,paypal,express,1,Sin notas
+321,ORD-20250528-00321,21,2025-05-28,procesando,2565.41,20,380.0,538.74,2971.07,bank_transfer,same_day,0,Sin notas
+322,ORD-20251021-00322,287,2025-10-21,pendiente,2449.37,4,330.0,514.37,3195.77,credit_card,standard,0,Sin notas
+323,ORD-20250419-00323,34,2025-04-19,enviado,1092.55,3,130.0,229.44,1419.21,debit_card,same_day,2,Sin notas
+324,ORD-20251019-00324,110,2025-10-19,enviado,1245.11,0,470.0,261.47,1976.58,cash_on_delivery,express,0,Sin notas
+325,ORD-20240523-00325,6,2024-05-23,cancelado,1827.68,4,300.0,383.81,2438.38,paypal,express,0,Nota del cliente: Llamar antes
+326,ORD-20230915-00326,157,2023-09-15,cancelado,327.1,5,300.0,68.69,679.44,credit_card,same_day,5,Sin notas
+327,ORD-20230129-00327,161,2023-01-29,pendiente,2717.18,20,310.0,570.61,3054.35,bank_transfer,standard,0,Sin notas
+328,ORD-20230116-00328,147,2023-01-16,pendiente,2934.78,0,460.0,616.3,4011.08,debit_card,standard,0,Sin notas
+329,ORD-20240702-00329,203,2024-07-02,procesando,805.31,16,230.0,169.12,1075.58,cash_on_delivery,express,0,Sin notas
+330,ORD-20240123-00330,309,2024-01-23,procesando,271.63,13,190.0,57.04,483.36,paypal,express,3,Sin notas
+331,ORD-20230204-00331,226,2023-02-04,entregado,3404.25,16,430.0,714.89,4004.46,bank_transfer,express,0,Sin notas
+332,ORD-20240531-00332,34,2024-05-31,enviado,1818.74,1,350.0,381.94,2532.49,cash_on_delivery,standard,0,Sin notas
+333,ORD-20250726-00333,95,2025-07-26,entregado,1309.79,5,340.0,275.06,1859.36,debit_card,pickup,0,Nota del cliente: Envolver para regalo
+334,ORD-20250312-00334,100,2025-03-12,cancelado,2020.58,3,320.0,424.32,2704.28,bank_transfer,standard,0,Sin notas
+335,ORD-20250118-00335,299,2025-01-18,procesando,835.42,4,210.0,175.44,1187.44,credit_card,pickup,0,Sin notas
+336,ORD-20250808-00336,322,2025-08-08,enviado,4316.88,3,40.0,906.54,5133.91,bank_transfer,same_day,0,Sin notas
+337,ORD-20250923-00337,312,2025-09-23,cancelado,3039.11,20,180.0,638.21,3249.5,paypal,standard,1,Sin notas
+338,ORD-20241113-00338,298,2024-11-13,pendiente,5980.4,2,80.0,1255.88,7196.67,bank_transfer,pickup,0,Sin notas
+339,ORD-20240117-00339,60,2024-01-17,pendiente,3798.92,9,500.0,797.77,4754.79,credit_card,same_day,0,Sin notas
+340,ORD-20241129-00340,55,2024-11-29,cancelado,262.45,6,230.0,55.11,531.81,credit_card,standard,0,Sin notas
+341,ORD-20250607-00341,303,2025-06-07,cancelado,1160.34,4,50.0,243.67,1407.6,paypal,same_day,10,Sin notas
+342,ORD-20241126-00342,135,2024-11-26,pendiente,4295.54,3,210.0,902.06,5278.73,bank_transfer,same_day,0,Nota del cliente: Entregar por la tarde
+343,ORD-20250712-00343,197,2025-07-12,entregado,224.2,2,200.0,47.08,466.8,cash_on_delivery,same_day,0,Sin notas
+344,ORD-20240711-00344,138,2024-07-11,procesando,2256.91,9,310.0,473.95,2837.74,credit_card,same_day,0,Sin notas
+345,ORD-20251021-00345,119,2025-10-21,cancelado,2939.74,17,160.0,617.35,3217.33,paypal,express,0,Nota del cliente: Envolver para regalo
+346,ORD-20250817-00346,149,2025-08-17,enviado,909.42,8,430.0,190.98,1457.65,debit_card,same_day,0,Nota del cliente: Envolver para regalo
+347,ORD-20231209-00347,332,2023-12-09,pendiente,3269.06,16,130.0,686.5,3562.51,debit_card,same_day,0,Sin notas
+348,ORD-20241111-00348,273,2024-11-11,pendiente,2643.2,17,310.0,555.07,3058.93,bank_transfer,standard,0,Sin notas
+349,ORD-20230203-00349,98,2023-02-03,cancelado,1049.91,8,500.0,220.48,1686.4,bank_transfer,pickup,0,Sin notas
+350,ORD-20250731-00350,17,2025-07-31,entregado,2990.2,9,210.0,627.94,3559.02,cash_on_delivery,pickup,0,Sin notas
+351,ORD-20250310-00351,117,2025-03-10,pendiente,4169.82,13,170.0,875.66,4673.4,cash_on_delivery,pickup,0,Sin notas
+352,ORD-20240905-00352,253,2024-09-05,pendiente,1557.0,2,50.0,326.97,1902.83,credit_card,standard,0,Sin notas
+353,ORD-20240318-00353,223,2024-03-18,entregado,3903.93,17,480.0,819.83,4540.09,paypal,pickup,0,Sin notas
+354,ORD-20250908-00354,80,2025-09-08,cancelado,110.09,7,20.0,23.12,145.5,credit_card,express,0,Sin notas
+355,ORD-20231005-00355,60,2023-10-05,pendiente,1653.77,5,360.0,347.29,2278.37,cash_on_delivery,express,0,Sin notas
+356,ORD-20240406-00356,129,2024-04-06,procesando,1255.23,11,320.0,263.6,1700.75,paypal,pickup,0,Sin notas
+357,ORD-20250605-00357,66,2025-06-05,cancelado,1265.07,6,280.0,265.66,1734.83,bank_transfer,express,0,Sin notas
+358,ORD-20241225-00358,89,2024-12-25,pendiente,3178.29,1,240.0,667.44,4053.95,paypal,express,0,Sin notas
+359,ORD-20230729-00359,315,2023-07-29,cancelado,657.57,5,270.0,138.09,1032.78,paypal,pickup,10,Sin notas
+360,ORD-20231230-00360,82,2023-12-30,pendiente,5276.39,7,320.0,1108.04,6335.08,cash_on_delivery,same_day,0,Nota del cliente: Envolver para regalo
+361,ORD-20250629-00361,41,2025-06-29,cancelado,5354.05,8,270.0,1124.35,6320.08,cash_on_delivery,standard,0,Sin notas
+362,ORD-20230412-00362,20,2023-04-12,entregado,3123.87,6,490.0,656.01,4082.45,credit_card,same_day,1,Sin notas
+363,ORD-20231002-00363,209,2023-10-02,entregado,3161.66,19,390.0,663.95,3614.89,debit_card,express,2,Nota del cliente: Llamar antes
+364,ORD-20250730-00364,31,2025-07-30,entregado,1776.56,14,0.0,373.08,1900.92,paypal,standard,0,Sin notas
+365,ORD-20231223-00365,243,2023-12-23,cancelado,105.99,14,170.0,22.26,283.41,credit_card,standard,0,Sin notas
+366,ORD-20240208-00366,161,2024-02-08,cancelado,4893.48,18,430.0,1027.63,5470.28,credit_card,express,7,Sin notas
+367,ORD-20241012-00367,36,2024-10-12,enviado,673.4,5,440.0,141.41,1221.14,cash_on_delivery,standard,0,Sin notas
+368,ORD-20240215-00368,61,2024-02-15,procesando,155.68,18,180.0,32.69,340.35,cash_on_delivery,express,3,Sin notas
+369,ORD-20250630-00369,153,2025-06-30,procesando,761.22,16,450.0,159.86,1249.28,credit_card,standard,0,Sin notas
+370,ORD-20250308-00370,114,2025-03-08,pendiente,455.11,2,80.0,95.57,621.58,credit_card,standard,0,Sin notas
+371,ORD-20250618-00371,193,2025-06-18,cancelado,431.39,8,450.0,90.59,937.47,debit_card,pickup,0,Nota del cliente: Envolver para regalo
+372,ORD-20231206-00372,183,2023-12-06,cancelado,4141.41,15,160.0,869.7,4549.9,bank_transfer,pickup,8,Sin notas
+373,ORD-20251105-00373,248,2025-11-05,enviado,99.81,2,300.0,20.96,418.77,credit_card,express,0,Sin notas
+374,ORD-20240115-00374,124,2024-01-15,cancelado,2388.38,20,190.0,501.56,2602.26,paypal,standard,0,Sin notas
+375,ORD-20241208-00375,34,2024-12-08,entregado,299.43,5,490.0,62.88,837.34,credit_card,standard,0,Sin notas
+376,ORD-20230219-00376,236,2023-02-19,pendiente,2118.82,9,420.0,444.95,2793.08,paypal,express,0,Sin notas
+377,ORD-20230801-00377,238,2023-08-01,entregado,4318.9,1,350.0,906.97,5532.68,cash_on_delivery,same_day,9,Sin notas
+378,ORD-20241226-00378,263,2024-12-26,cancelado,6584.0,20,450.0,1382.64,7099.84,bank_transfer,same_day,0,Sin notas
+379,ORD-20230428-00379,125,2023-04-28,procesando,2348.11,7,150.0,493.1,2826.84,cash_on_delivery,pickup,0,Sin notas
+380,ORD-20250507-00380,43,2025-05-07,cancelado,3424.04,17,310.0,719.05,3871.0,debit_card,express,0,Nota del cliente: Envolver para regalo
+381,ORD-20240120-00381,267,2024-01-20,enviado,1743.42,10,0.0,366.12,1935.2,cash_on_delivery,express,7,Nota del cliente: Entregar por la tarde
+382,ORD-20230610-00382,91,2023-06-10,cancelado,4180.46,16,490.0,877.9,4879.49,debit_card,same_day,1,Sin notas
+383,ORD-20250608-00383,198,2025-06-08,cancelado,1951.52,16,10.0,409.82,2059.1,bank_transfer,standard,0,Sin notas
+384,ORD-20240109-00384,240,2024-01-09,cancelado,2548.8,20,180.0,535.25,2754.29,bank_transfer,express,0,Sin notas
+385,ORD-20250713-00385,256,2025-07-13,procesando,3445.46,20,380.0,723.55,3859.92,debit_card,same_day,0,Nota del cliente: Envolver para regalo
+386,ORD-20241230-00386,85,2024-12-30,procesando,3366.37,5,320.0,706.94,4224.99,debit_card,express,0,Sin notas
+387,ORD-20231211-00387,318,2023-12-11,cancelado,31.51,12,230.0,6.62,264.35,debit_card,pickup,0,Sin notas
+388,ORD-20240630-00388,188,2024-06-30,enviado,1877.05,6,110.0,394.18,2268.61,cash_on_delivery,standard,0,Sin notas
+389,ORD-20250203-00389,131,2025-02-03,pendiente,3928.3,7,10.0,824.94,4488.26,cash_on_delivery,standard,7,Sin notas
+390,ORD-20231112-00390,22,2023-11-12,pendiente,1152.22,12,440.0,241.97,1695.92,bank_transfer,express,9,Sin notas
+391,ORD-20230214-00391,52,2023-02-14,entregado,6803.57,17,220.0,1428.75,7295.71,paypal,express,0,Sin notas
+392,ORD-20240306-00392,269,2024-03-06,enviado,926.68,15,200.0,194.6,1182.28,bank_transfer,same_day,0,Sin notas
+393,ORD-20251029-00393,122,2025-10-29,procesando,3364.75,13,220.0,706.6,3853.93,bank_transfer,standard,2,Sin notas
+394,ORD-20240314-00394,53,2024-03-14,cancelado,4448.7,20,270.0,934.23,4763.19,credit_card,pickup,0,Sin notas
+395,ORD-20251129-00395,144,2025-11-29,pendiente,3700.02,12,330.0,777.0,4363.02,debit_card,standard,0,Sin notas
+396,ORD-20231025-00396,39,2023-10-25,enviado,1396.04,6,380.0,293.17,1985.45,credit_card,standard,0,Nota del cliente: Entregar por la tarde
+397,ORD-20230908-00397,163,2023-09-08,entregado,5946.67,12,350.0,1248.8,6831.87,credit_card,standard,0,Sin notas
+398,ORD-20240118-00398,201,2024-01-18,cancelado,86.6,17,220.0,18.19,310.07,paypal,pickup,0,Sin notas
+399,ORD-20250623-00399,92,2025-06-23,cancelado,1923.23,6,500.0,403.88,2711.72,cash_on_delivery,standard,0,Sin notas
+400,ORD-20230630-00400,224,2023-06-30,cancelado,4838.75,1,120.0,1016.14,5926.5,paypal,pickup,0,Sin notas
+401,ORD-20251209-00401,126,2025-12-09,enviado,745.84,7,400.0,156.63,1250.26,cash_on_delivery,same_day,0,Sin notas
+402,ORD-20250623-00402,78,2025-06-23,pendiente,7922.99,10,40.0,1663.83,8834.52,paypal,express,10,Sin notas
+403,ORD-20251107-00403,165,2025-11-07,procesando,3876.6,18,460.0,814.09,4452.9,cash_on_delivery,same_day,0,Nota del cliente: Dejar en portería
+404,ORD-20240915-00404,255,2024-09-15,cancelado,3339.56,18,310.0,701.31,3749.75,cash_on_delivery,express,0,Sin notas
+405,ORD-20231109-00405,74,2023-11-09,enviado,4180.2,6,10.0,877.84,4817.23,paypal,standard,5,Sin notas
+406,ORD-20230417-00406,194,2023-04-17,pendiente,3731.92,14,310.0,783.7,4303.15,credit_card,same_day,0,Sin notas
+407,ORD-20250327-00407,86,2025-03-27,enviado,2076.05,17,310.0,435.97,2469.09,credit_card,express,0,Sin notas
+408,ORD-20240702-00408,138,2024-07-02,cancelado,2650.53,16,460.0,556.61,3243.06,bank_transfer,same_day,10,Sin notas
+409,ORD-20241003-00409,190,2024-10-03,entregado,1677.78,1,290.0,352.33,2303.33,cash_on_delivery,standard,0,Sin notas
+410,ORD-20240828-00410,38,2024-08-28,procesando,2925.65,14,30.0,614.39,3160.45,cash_on_delivery,same_day,0,Sin notas
+411,ORD-20230425-00411,319,2023-04-25,enviado,365.0,14,100.0,76.65,490.55,credit_card,express,0,Nota del cliente: Entregar por la tarde
+412,ORD-20240309-00412,89,2024-03-09,entregado,801.69,20,340.0,168.35,1149.7,cash_on_delivery,pickup,9,Sin notas
+413,ORD-20230416-00413,87,2023-04-16,pendiente,499.22,16,170.0,104.84,694.18,paypal,standard,0,Nota del cliente: Envolver para regalo
+414,ORD-20250724-00414,171,2025-07-24,cancelado,172.75,15,480.0,36.28,663.12,cash_on_delivery,same_day,0,Sin notas
+415,ORD-20250804-00415,25,2025-08-04,pendiente,1857.25,14,160.0,390.02,2147.26,credit_card,pickup,0,Sin notas
+416,ORD-20250710-00416,297,2025-07-10,enviado,2367.46,16,360.0,497.17,2845.84,bank_transfer,standard,8,Sin notas
+417,ORD-20230115-00417,99,2023-01-15,procesando,4086.35,4,40.0,858.13,4821.03,bank_transfer,pickup,0,Sin notas
+418,ORD-20250703-00418,28,2025-07-03,enviado,876.76,4,170.0,184.12,1195.81,debit_card,standard,8,Sin notas
+419,ORD-20240418-00419,291,2024-04-18,procesando,1499.41,7,300.0,314.88,2009.33,cash_on_delivery,standard,0,Sin notas
+420,ORD-20230429-00420,30,2023-04-29,pendiente,1197.35,10,240.0,251.44,1569.06,bank_transfer,same_day,0,Sin notas
+421,ORD-20240318-00421,324,2024-03-18,procesando,2297.03,20,500.0,482.38,2820.0,debit_card,standard,4,Nota del cliente: Entregar por la tarde
+422,ORD-20230212-00422,92,2023-02-12,cancelado,2014.35,8,160.0,423.01,2436.21,paypal,standard,0,Sin notas
+423,ORD-20230601-00423,267,2023-06-01,enviado,774.69,2,450.0,162.68,1371.88,credit_card,standard,8,Sin notas
+424,ORD-20231022-00424,270,2023-10-22,cancelado,2751.92,16,250.0,577.9,3139.51,cash_on_delivery,pickup,0,Sin notas
+425,ORD-20240908-00425,166,2024-09-08,procesando,4159.01,0,170.0,873.39,5202.4,debit_card,same_day,0,Sin notas
+426,ORD-20251213-00426,119,2025-12-13,procesando,3003.06,2,280.0,630.64,3853.64,cash_on_delivery,same_day,0,Sin notas
+427,ORD-20230620-00427,254,2023-06-20,entregado,501.15,13,70.0,105.24,611.24,bank_transfer,express,0,Sin notas
+428,ORD-20240830-00428,88,2024-08-30,procesando,2274.9,8,50.0,477.73,2620.64,cash_on_delivery,same_day,0,Sin notas
+429,ORD-20250219-00429,282,2025-02-19,enviado,1586.85,15,370.0,333.24,2052.06,credit_card,express,0,Sin notas
+430,ORD-20250518-00430,327,2025-05-18,pendiente,1190.03,8,460.0,249.91,1804.74,credit_card,pickup,0,Sin notas
+431,ORD-20250223-00431,142,2025-02-23,pendiente,2370.6,8,480.0,497.83,3158.78,debit_card,pickup,0,Sin notas
+432,ORD-20230813-00432,316,2023-08-13,cancelado,3371.99,19,360.0,708.12,3799.43,debit_card,pickup,0,Sin notas
+433,ORD-20240630-00433,16,2024-06-30,cancelado,1497.52,6,270.0,314.48,1992.15,credit_card,same_day,0,Sin notas
+434,ORD-20250225-00434,9,2025-02-25,pendiente,3636.62,17,0.0,763.69,3782.08,bank_transfer,express,1,Sin notas
+435,ORD-20240213-00435,223,2024-02-13,procesando,673.4,11,100.0,141.41,840.74,debit_card,express,2,Sin notas
+436,ORD-20241119-00436,110,2024-11-19,procesando,1235.52,16,250.0,259.46,1547.3,paypal,same_day,10,Sin notas
+437,ORD-20241211-00437,207,2024-12-11,enviado,423.96,16,150.0,89.03,595.16,cash_on_delivery,standard,0,Sin notas
+438,ORD-20230705-00438,114,2023-07-05,enviado,5634.47,18,220.0,1183.24,6023.51,debit_card,pickup,10,Sin notas
+439,ORD-20230804-00439,14,2023-08-04,pendiente,570.62,18,310.0,119.83,897.74,credit_card,express,0,Nota del cliente: Envolver para regalo
+440,ORD-20230509-00440,278,2023-05-09,cancelado,2981.35,19,280.0,626.08,3320.97,bank_transfer,same_day,0,Sin notas
+441,ORD-20240424-00441,34,2024-04-24,cancelado,1731.22,12,460.0,363.56,2347.03,bank_transfer,pickup,3,Sin notas
+442,ORD-20230629-00442,192,2023-06-29,pendiente,789.61,18,160.0,165.82,973.3,paypal,express,0,Sin notas
+443,ORD-20240504-00443,202,2024-05-04,procesando,3186.17,0,160.0,669.1,4015.27,paypal,pickup,0,Sin notas
+444,ORD-20230810-00444,136,2023-08-10,cancelado,3509.71,17,330.0,737.04,3980.1,cash_on_delivery,standard,0,Nota del cliente: Envolver para regalo
+445,ORD-20250401-00445,63,2025-04-01,enviado,2075.14,7,210.0,435.78,2575.66,bank_transfer,same_day,3,Sin notas
+446,ORD-20241007-00446,153,2024-10-07,pendiente,3492.7,12,320.0,733.47,4127.05,bank_transfer,pickup,0,Sin notas
+447,ORD-20230412-00447,185,2023-04-12,procesando,1218.48,18,330.0,255.88,1585.03,cash_on_delivery,pickup,0,Sin notas
+448,ORD-20240627-00448,272,2024-06-27,entregado,884.52,14,120.0,185.75,1066.44,cash_on_delivery,express,0,Sin notas
+449,ORD-20250322-00449,10,2025-03-22,enviado,1404.56,8,420.0,294.96,2007.16,credit_card,same_day,0,Sin notas
+450,ORD-20240629-00450,124,2024-06-29,pendiente,5306.21,7,20.0,1114.3,6069.08,debit_card,express,0,Sin notas
+451,ORD-20240510-00451,210,2024-05-10,entregado,1934.6,12,190.0,406.27,2298.72,debit_card,same_day,0,Sin notas
+452,ORD-20250705-00452,25,2025-07-05,entregado,2506.22,20,50.0,526.31,2581.29,credit_card,express,5,Sin notas
+453,ORD-20240705-00453,317,2024-07-05,procesando,1883.05,17,350.0,395.44,2308.37,paypal,express,0,Sin notas
+454,ORD-20230522-00454,257,2023-05-22,pendiente,416.03,8,100.0,87.37,570.12,cash_on_delivery,pickup,0,Sin notas
+455,ORD-20230618-00455,23,2023-06-18,procesando,2315.76,4,110.0,486.31,2819.44,debit_card,same_day,0,Sin notas
+456,ORD-20251203-00456,297,2025-12-03,entregado,805.41,13,260.0,169.14,1129.85,cash_on_delivery,same_day,1,Sin notas
+457,ORD-20240405-00457,43,2024-04-05,pendiente,142.02,6,270.0,29.82,433.32,paypal,same_day,4,Sin notas
+458,ORD-20230919-00458,203,2023-09-19,cancelado,1546.91,6,200.0,324.85,1978.95,credit_card,standard,3,Sin notas
+459,ORD-20230516-00459,14,2023-05-16,entregado,1275.72,12,100.0,267.9,1490.53,credit_card,pickup,0,Sin notas
+460,ORD-20240509-00460,316,2024-05-09,pendiente,3009.11,16,240.0,631.91,3399.56,paypal,express,0,Sin notas
+461,ORD-20230927-00461,26,2023-09-27,entregado,2654.14,1,220.0,557.37,3404.97,debit_card,express,1,Sin notas
+462,ORD-20240427-00462,258,2024-04-27,entregado,351.14,1,250.0,73.74,671.37,debit_card,pickup,3,Sin notas
+463,ORD-20230313-00463,308,2023-03-13,cancelado,4264.74,12,250.0,895.6,4898.57,credit_card,same_day,0,Sin notas
+464,ORD-20250522-00464,83,2025-05-22,entregado,5787.13,18,450.0,1215.3,6410.75,bank_transfer,same_day,6,Sin notas
+465,ORD-20231202-00465,111,2023-12-02,enviado,1308.22,13,100.0,274.73,1512.88,debit_card,standard,10,Sin notas
+466,ORD-20240416-00466,175,2024-04-16,procesando,2878.08,16,420.0,604.4,3441.99,debit_card,express,10,Sin notas
+467,ORD-20250513-00467,293,2025-05-13,cancelado,2655.51,2,430.0,557.66,3590.06,cash_on_delivery,same_day,0,Nota del cliente: Envolver para regalo
+468,ORD-20231206-00468,6,2023-12-06,cancelado,5455.0,11,390.0,1145.55,6390.5,cash_on_delivery,pickup,8,Sin notas
+469,ORD-20240502-00469,77,2024-05-02,pendiente,4786.96,8,350.0,1005.26,5759.26,paypal,standard,6,Nota del cliente: Llamar antes
+470,ORD-20250902-00470,210,2025-09-02,entregado,4181.87,10,360.0,878.19,5001.87,cash_on_delivery,standard,0,Sin notas
+471,ORD-20230217-00471,175,2023-02-17,enviado,2766.48,5,410.0,580.96,3619.12,paypal,express,0,Sin notas
+472,ORD-20230630-00472,186,2023-06-30,procesando,1520.19,4,280.0,319.24,2058.62,debit_card,pickup,0,Sin notas
+473,ORD-20231220-00473,286,2023-12-20,enviado,2826.36,8,440.0,593.54,3633.79,paypal,express,0,Sin notas
+474,ORD-20240102-00474,21,2024-01-02,procesando,2946.59,17,360.0,618.78,3424.45,paypal,standard,0,Sin notas
+475,ORD-20240625-00475,9,2024-06-25,entregado,295.52,6,380.0,62.06,719.85,credit_card,same_day,4,Nota del cliente: Envolver para regalo
+476,ORD-20250817-00476,87,2025-08-17,pendiente,5843.68,14,410.0,1227.17,6662.73,debit_card,express,0,Sin notas
+477,ORD-20241021-00477,94,2024-10-21,entregado,4336.71,15,300.0,910.71,4896.91,cash_on_delivery,pickup,0,Sin notas
+478,ORD-20240702-00478,286,2024-07-02,entregado,2693.04,18,80.0,565.54,2853.83,cash_on_delivery,standard,6,Sin notas
+479,ORD-20250801-00479,269,2025-08-01,cancelado,588.15,15,10.0,123.51,633.44,cash_on_delivery,express,1,Nota del cliente: Dejar en portería
+480,ORD-20231113-00480,259,2023-11-13,cancelado,2087.66,1,360.0,438.41,2865.19,paypal,standard,0,Sin notas
+481,ORD-20230406-00481,212,2023-04-06,procesando,2127.19,16,110.0,446.71,2343.55,paypal,pickup,0,Sin notas
+482,ORD-20230811-00482,216,2023-08-11,entregado,1267.76,4,370.0,266.23,1853.28,paypal,pickup,0,Sin notas
+483,ORD-20250122-00483,63,2025-01-22,procesando,3069.0,3,300.0,644.49,3921.42,bank_transfer,standard,7,Sin notas
+484,ORD-20250615-00484,80,2025-06-15,entregado,1037.2,17,280.0,217.81,1358.69,paypal,express,0,Sin notas
+485,ORD-20250609-00485,210,2025-06-09,procesando,1615.07,16,200.0,339.16,1895.82,debit_card,pickup,0,Sin notas
+486,ORD-20231004-00486,65,2023-10-04,entregado,3478.26,6,50.0,730.43,4049.99,credit_card,same_day,2,Nota del cliente: Llamar antes
+487,ORD-20250609-00487,144,2025-06-09,pendiente,5565.86,15,490.0,1168.83,6389.81,debit_card,standard,0,Sin notas
+488,ORD-20240711-00488,226,2024-07-11,enviado,2377.46,18,120.0,499.27,2568.79,debit_card,express,8,Sin notas
+489,ORD-20240605-00489,266,2024-06-05,pendiente,550.45,4,230.0,115.59,874.02,cash_on_delivery,express,0,Sin notas
+490,ORD-20230122-00490,65,2023-01-22,entregado,2668.79,8,400.0,560.45,3415.74,paypal,same_day,0,Sin notas
+491,ORD-20250606-00491,155,2025-06-06,entregado,997.1,20,400.0,209.39,1407.07,cash_on_delivery,express,0,Sin notas
+492,ORD-20250731-00492,130,2025-07-31,cancelado,6037.84,4,440.0,1267.95,7504.28,cash_on_delivery,standard,0,Sin notas
+493,ORD-20250525-00493,295,2025-05-25,pendiente,1567.08,2,440.0,329.09,2304.83,cash_on_delivery,pickup,0,Sin notas
+494,ORD-20250212-00494,141,2025-02-12,pendiente,4288.42,11,260.0,900.57,4977.26,debit_card,standard,0,Sin notas
+495,ORD-20241213-00495,258,2024-12-13,entregado,5914.1,3,270.0,1241.96,7248.64,debit_card,same_day,0,Sin notas
+496,ORD-20230929-00496,33,2023-09-29,enviado,1701.76,1,450.0,357.37,2492.11,paypal,standard,0,Nota del cliente: Entregar por la tarde
+497,ORD-20240515-00497,260,2024-05-15,pendiente,5270.44,9,130.0,1106.79,6032.89,cash_on_delivery,pickup,0,Sin notas
+498,ORD-20240401-00498,62,2024-04-01,pendiente,1219.65,18,290.0,256.13,1546.24,credit_card,pickup,9,Sin notas
+499,ORD-20240418-00499,138,2024-04-18,entregado,2254.66,20,10.0,473.48,2287.21,credit_card,standard,0,Sin notas
+500,ORD-20241223-00500,60,2024-12-23,cancelado,3099.12,9,310.0,650.82,3781.02,debit_card,same_day,0,Sin notas
+501,ORD-20250215-00501,255,2025-02-15,cancelado,4105.19,19,350.0,862.09,4537.29,bank_transfer,pickup,0,Sin notas
+502,ORD-20230405-00502,254,2023-04-05,cancelado,725.32,15,350.0,152.32,1118.84,cash_on_delivery,express,0,Sin notas
+503,ORD-20230330-00503,64,2023-03-30,cancelado,4789.62,5,80.0,1005.82,5635.96,bank_transfer,express,7,Sin notas
+504,ORD-20251216-00504,42,2025-12-16,entregado,2271.29,5,480.0,476.97,3114.7,cash_on_delivery,same_day,0,Sin notas
+505,ORD-20231002-00505,48,2023-10-02,procesando,5344.34,4,30.0,1122.31,6282.88,paypal,pickup,0,Sin notas
+506,ORD-20250320-00506,67,2025-03-20,procesando,272.55,11,130.0,57.24,429.81,debit_card,express,0,Sin notas
+507,ORD-20240123-00507,290,2024-01-23,enviado,1063.28,9,240.0,223.29,1430.87,credit_card,express,0,Sin notas
+508,ORD-20240711-00508,232,2024-07-11,pendiente,3866.26,20,390.0,811.91,4294.92,bank_transfer,same_day,0,Sin notas
+509,ORD-20240604-00509,21,2024-06-04,entregado,3296.96,4,60.0,692.36,3917.44,bank_transfer,pickup,0,Sin notas
+510,ORD-20240329-00510,317,2024-03-29,pendiente,2051.8,11,390.0,430.88,2646.98,credit_card,express,0,Sin notas
+511,ORD-20240617-00511,322,2024-06-17,entregado,2462.65,10,130.0,517.16,2863.55,bank_transfer,same_day,0,Sin notas
+512,ORD-20231001-00512,290,2023-10-01,entregado,2281.0,14,90.0,479.01,2530.67,cash_on_delivery,pickup,0,Sin notas
+513,ORD-20230227-00513,189,2023-02-27,procesando,5078.53,7,90.0,1066.49,5879.52,debit_card,pickup,0,Sin notas
+514,ORD-20240417-00514,154,2024-04-17,pendiente,2985.43,10,470.0,626.94,3783.83,credit_card,express,0,Nota del cliente: Entregar por la tarde
+515,ORD-20250114-00515,201,2025-01-14,enviado,3363.83,2,90.0,706.4,4092.95,cash_on_delivery,express,0,Sin notas
+516,ORD-20230213-00516,190,2023-02-13,pendiente,1594.53,19,80.0,334.85,1706.42,bank_transfer,pickup,0,Nota del cliente: Entregar por la tarde
+517,ORD-20240325-00517,109,2024-03-25,pendiente,387.82,4,300.0,81.44,753.75,bank_transfer,same_day,0,Sin notas
+518,ORD-20230422-00518,301,2023-04-22,pendiente,5582.26,18,500.0,1172.27,6249.72,debit_card,same_day,1,Sin notas
+519,ORD-20241210-00519,332,2024-12-10,procesando,4488.35,7,150.0,942.55,5266.72,debit_card,express,0,Sin notas
+520,ORD-20230519-00520,62,2023-05-19,entregado,3416.21,1,450.0,717.4,4549.45,bank_transfer,same_day,0,Sin notas
+521,ORD-20250405-00521,126,2025-04-05,entregado,5365.82,3,170.0,1126.82,6501.67,bank_transfer,standard,5,Sin notas
+522,ORD-20250617-00522,267,2025-06-17,pendiente,2546.24,14,250.0,534.71,2974.48,cash_on_delivery,pickup,0,Sin notas
+523,ORD-20240415-00523,233,2024-04-15,enviado,1182.21,1,450.0,248.26,1868.65,bank_transfer,same_day,0,Sin notas
+524,ORD-20250818-00524,309,2025-08-18,enviado,2136.98,17,190.0,448.77,2412.46,cash_on_delivery,express,0,Sin notas
+525,ORD-20251016-00525,171,2025-10-16,procesando,1840.46,3,160.0,386.5,2331.75,bank_transfer,standard,7,Sin notas
+526,ORD-20250817-00526,61,2025-08-17,pendiente,3147.38,6,60.0,660.95,3679.49,paypal,same_day,4,Sin notas
+527,ORD-20230721-00527,193,2023-07-21,cancelado,1764.63,8,140.0,370.57,2134.03,cash_on_delivery,express,0,Sin notas
+528,ORD-20230410-00528,15,2023-04-10,procesando,2590.82,13,150.0,544.07,2948.08,paypal,standard,0,Sin notas
+529,ORD-20250326-00529,154,2025-03-26,entregado,930.68,2,230.0,195.44,1337.51,cash_on_delivery,standard,0,Nota del cliente: Llamar antes
+530,ORD-20250519-00530,298,2025-05-19,procesando,3496.58,2,170.0,734.28,4330.93,paypal,pickup,0,Sin notas
+531,ORD-20230223-00531,156,2023-02-23,procesando,395.64,20,80.0,83.08,479.59,debit_card,pickup,0,Sin notas
+532,ORD-20231123-00532,250,2023-11-23,enviado,3969.7,14,300.0,833.64,4547.58,cash_on_delivery,same_day,0,Sin notas
+533,ORD-20230524-00533,297,2023-05-24,pendiente,196.36,6,290.0,41.24,515.82,debit_card,pickup,0,Sin notas
+534,ORD-20250415-00534,108,2025-04-15,entregado,1045.78,17,310.0,219.61,1397.61,credit_card,pickup,0,Sin notas
+535,ORD-20241013-00535,333,2024-10-13,procesando,2901.4,16,310.0,609.29,3356.47,cash_on_delivery,same_day,9,Sin notas
+536,ORD-20240209-00536,164,2024-02-09,enviado,107.12,10,320.0,22.5,438.91,debit_card,same_day,0,Sin notas
+537,ORD-20250605-00537,282,2025-06-05,enviado,3909.65,16,120.0,821.03,4225.14,bank_transfer,express,0,Nota del cliente: Dejar en portería
+538,ORD-20250107-00538,119,2025-01-07,entregado,2339.8,17,70.0,491.36,2503.39,credit_card,express,6,Sin notas
+539,ORD-20250819-00539,333,2025-08-19,cancelado,2293.23,0,490.0,481.58,3264.81,debit_card,standard,0,Sin notas
+540,ORD-20230316-00540,98,2023-03-16,enviado,4283.76,11,400.0,899.59,5112.14,debit_card,same_day,2,Sin notas
+541,ORD-20240117-00541,62,2024-01-17,procesando,748.14,16,410.0,157.11,1195.55,debit_card,pickup,0,Sin notas
+542,ORD-20231121-00542,124,2023-11-21,entregado,1103.36,0,420.0,231.71,1755.07,debit_card,same_day,2,Nota del cliente: Dejar en portería
+543,ORD-20231026-00543,36,2023-10-26,entregado,1106.89,3,60.0,232.45,1366.13,debit_card,pickup,0,Sin notas
+544,ORD-20240511-00544,123,2024-05-11,enviado,3028.7,12,350.0,636.03,3651.29,paypal,pickup,0,Sin notas
+545,ORD-20251112-00545,237,2025-11-12,cancelado,1568.87,19,170.0,329.46,1770.24,paypal,pickup,0,Sin notas
+546,ORD-20241220-00546,275,2024-12-20,enviado,4558.23,16,440.0,957.23,5226.14,paypal,same_day,0,Sin notas
+547,ORD-20251014-00547,148,2025-10-14,procesando,2156.95,1,500.0,452.96,3088.34,debit_card,pickup,0,Sin notas
+548,ORD-20240121-00548,330,2024-01-21,cancelado,1739.35,10,180.0,365.26,2110.68,paypal,same_day,0,Sin notas
+549,ORD-20250119-00549,319,2025-01-19,procesando,4019.02,1,450.0,843.99,5272.82,cash_on_delivery,pickup,0,Sin notas
+550,ORD-20230807-00550,124,2023-08-07,procesando,2483.68,10,450.0,521.57,3206.88,paypal,standard,0,Sin notas
+551,ORD-20230216-00551,332,2023-02-16,entregado,5882.66,4,320.0,1235.36,7202.71,bank_transfer,standard,0,Sin notas
+552,ORD-20230821-00552,94,2023-08-21,cancelado,5690.36,7,120.0,1194.98,6607.01,paypal,same_day,0,Sin notas
+553,ORD-20251020-00553,319,2025-10-20,pendiente,3144.68,6,330.0,660.38,3946.38,paypal,same_day,0,Sin notas
+554,ORD-20230929-00554,133,2023-09-29,enviado,633.88,0,100.0,133.11,866.99,cash_on_delivery,same_day,1,Nota del cliente: Entregar por la tarde
+555,ORD-20240212-00555,303,2024-02-12,enviado,433.56,3,240.0,91.05,751.6,bank_transfer,express,1,Sin notas
+556,ORD-20250305-00556,233,2025-03-05,procesando,3515.1,5,220.0,738.17,4297.52,credit_card,pickup,0,Nota del cliente: Dejar en portería
+557,ORD-20250331-00557,238,2025-03-31,pendiente,2619.56,10,180.0,550.11,3087.71,cash_on_delivery,standard,0,Sin notas
+558,ORD-20230603-00558,162,2023-06-03,entregado,3011.78,18,160.0,632.47,3262.13,credit_card,standard,0,Sin notas
+559,ORD-20250520-00559,149,2025-05-20,entregado,3023.34,18,160.0,634.9,3274.04,cash_on_delivery,standard,0,Sin notas
+560,ORD-20231209-00560,158,2023-12-09,entregado,3367.88,6,340.0,707.25,4213.06,paypal,same_day,0,Sin notas
+561,ORD-20231111-00561,254,2023-11-11,cancelado,1403.05,8,120.0,294.64,1705.45,cash_on_delivery,standard,0,Sin notas
+562,ORD-20240310-00562,23,2024-03-10,entregado,295.52,4,0.0,62.06,345.76,credit_card,standard,0,Sin notas
+563,ORD-20230311-00563,201,2023-03-11,pendiente,1920.87,5,270.0,403.38,2498.21,debit_card,standard,0,Sin notas
+564,ORD-20240509-00564,250,2024-05-09,procesando,4122.56,4,420.0,865.74,5243.4,cash_on_delivery,pickup,0,Sin notas
+565,ORD-20251107-00565,55,2025-11-07,entregado,3653.49,18,360.0,767.23,4123.09,credit_card,standard,0,Sin notas
+566,ORD-20240112-00566,64,2024-01-12,entregado,4024.94,18,150.0,845.24,4295.69,credit_card,express,0,Sin notas
+567,ORD-20251009-00567,38,2025-10-09,procesando,3037.27,13,290.0,637.83,3570.25,credit_card,pickup,0,Sin notas
+568,ORD-20231206-00568,208,2023-12-06,pendiente,3431.61,16,500.0,720.64,4103.19,debit_card,express,1,Sin notas
+569,ORD-20231208-00569,203,2023-12-08,enviado,820.74,10,130.0,172.36,1041.03,bank_transfer,express,0,Sin notas
+570,ORD-20240823-00570,171,2024-08-23,entregado,3572.18,1,170.0,750.16,4456.62,debit_card,express,0,Sin notas
+571,ORD-20230726-00571,53,2023-07-26,pendiente,3331.34,10,60.0,699.58,3757.79,credit_card,standard,0,Sin notas
+572,ORD-20240831-00572,2,2024-08-31,pendiente,1562.97,2,460.0,328.22,2319.93,debit_card,same_day,8,Nota del cliente: Entregar por la tarde
+573,ORD-20240703-00573,87,2024-07-03,cancelado,1530.86,4,140.0,321.48,1931.11,cash_on_delivery,express,0,Sin notas
+574,ORD-20250528-00574,285,2025-05-28,pendiente,939.5,13,210.0,197.3,1224.67,paypal,same_day,0,Sin notas
+575,ORD-20230611-00575,212,2023-06-11,entregado,1818.39,11,250.0,381.86,2250.23,bank_transfer,pickup,0,Sin notas
+576,ORD-20240210-00576,56,2024-02-10,procesando,2777.82,6,110.0,583.34,3304.49,paypal,same_day,0,Nota del cliente: Dejar en portería
+577,ORD-20250911-00577,143,2025-09-11,procesando,2233.05,14,430.0,468.94,2819.36,cash_on_delivery,same_day,0,Sin notas
+578,ORD-20251009-00578,191,2025-10-09,enviado,4673.07,2,340.0,981.34,5900.95,credit_card,express,5,Sin notas
+579,ORD-20231002-00579,85,2023-10-02,enviado,5000.22,3,100.0,1050.05,6000.26,paypal,pickup,5,Sin notas
+580,ORD-20240423-00580,136,2024-04-23,entregado,2931.11,3,170.0,615.53,3628.71,bank_transfer,standard,2,Sin notas
+581,ORD-20240129-00581,321,2024-01-29,enviado,4818.08,12,230.0,1011.8,5481.71,credit_card,same_day,0,Nota del cliente: Llamar antes
+582,ORD-20250919-00582,159,2025-09-19,procesando,4173.05,14,290.0,876.34,4755.16,credit_card,same_day,0,Sin notas
+583,ORD-20230722-00583,189,2023-07-22,cancelado,1475.7,20,0.0,309.9,1490.46,bank_transfer,standard,0,Sin notas
+584,ORD-20250824-00584,91,2025-08-24,enviado,1823.37,17,270.0,382.91,2166.31,credit_card,pickup,0,Sin notas
+585,ORD-20240621-00585,156,2024-06-21,pendiente,4002.79,13,200.0,840.59,4523.02,paypal,same_day,4,Sin notas
+586,ORD-20250808-00586,73,2025-08-08,procesando,4423.27,15,40.0,928.89,4728.67,cash_on_delivery,express,0,Sin notas
+587,ORD-20231021-00587,299,2023-10-21,cancelado,1257.52,15,10.0,264.08,1342.97,cash_on_delivery,pickup,0,Sin notas
+588,ORD-20250710-00588,230,2025-07-10,cancelado,2321.17,11,110.0,487.45,2663.29,debit_card,same_day,0,Sin notas
+589,ORD-20250606-00589,282,2025-06-06,entregado,394.07,8,370.0,82.75,815.29,cash_on_delivery,same_day,5,Sin notas
+590,ORD-20240216-00590,283,2024-02-16,entregado,594.4,13,30.0,124.82,671.95,debit_card,standard,0,Nota del cliente: Envolver para regalo
+591,ORD-20230721-00591,233,2023-07-21,procesando,4172.9,6,300.0,876.31,5098.84,bank_transfer,express,0,Nota del cliente: Llamar antes
+592,ORD-20250610-00592,205,2025-06-10,pendiente,1387.72,9,330.0,291.42,1884.25,bank_transfer,same_day,0,Sin notas
+593,ORD-20230218-00593,67,2023-02-18,pendiente,2483.67,5,60.0,521.57,2941.06,credit_card,pickup,0,Nota del cliente: Dejar en portería
+594,ORD-20240629-00594,81,2024-06-29,enviado,2815.67,13,50.0,591.29,3090.92,paypal,standard,2,Sin notas
+595,ORD-20250423-00595,236,2025-04-23,procesando,409.3,0,400.0,85.95,895.25,paypal,pickup,0,Nota del cliente: Envolver para regalo
+596,ORD-20240501-00596,149,2024-05-01,pendiente,3341.68,19,500.0,701.75,3908.51,debit_card,standard,0,Sin notas
+597,ORD-20230706-00597,60,2023-07-06,entregado,4036.46,12,390.0,847.66,4789.74,paypal,pickup,0,Nota del cliente: Llamar antes
+598,ORD-20230810-00598,272,2023-08-10,pendiente,3484.43,18,80.0,731.73,3668.96,credit_card,same_day,0,Nota del cliente: Envolver para regalo
+599,ORD-20250919-00599,199,2025-09-19,procesando,2050.12,9,320.0,430.53,2616.14,credit_card,same_day,6,Sin notas
+600,ORD-20230126-00600,309,2023-01-26,procesando,1866.1,11,50.0,391.88,2102.71,debit_card,pickup,6,Nota del cliente: Entregar por la tarde
+601,ORD-20230212-00601,256,2023-02-12,entregado,2075.92,11,170.0,435.94,2453.51,paypal,standard,0,Sin notas
+602,ORD-20240723-00602,325,2024-07-23,entregado,2113.1,10,420.0,443.75,2765.54,paypal,same_day,0,Sin notas
+603,ORD-20230426-00603,282,2023-04-26,cancelado,362.79,20,40.0,76.19,406.42,cash_on_delivery,standard,0,Sin notas
+604,ORD-20230530-00604,286,2023-05-30,pendiente,1021.31,12,320.0,214.48,1433.23,debit_card,express,8,Nota del cliente: Envolver para regalo
+605,ORD-20250327-00605,40,2025-03-27,enviado,3900.36,11,50.0,819.08,4340.4,credit_card,standard,0,Sin notas
+606,ORD-20250410-00606,36,2025-04-10,procesando,1555.09,17,20.0,326.57,1637.29,credit_card,express,0,Sin notas
+607,ORD-20240119-00607,244,2024-01-19,enviado,3256.93,20,500.0,683.96,3789.5,credit_card,same_day,5,Sin notas
+608,ORD-20231228-00608,288,2023-12-28,enviado,327.34,14,200.0,68.74,550.25,bank_transfer,standard,0,Nota del cliente: Entregar por la tarde
+609,ORD-20240126-00609,130,2024-01-26,pendiente,1078.52,11,100.0,226.49,1286.37,paypal,standard,0,Sin notas
+610,ORD-20250123-00610,164,2025-01-23,pendiente,1922.61,5,430.0,403.75,2660.23,bank_transfer,express,5,Nota del cliente: Envolver para regalo
+611,ORD-20240503-00611,156,2024-05-03,enviado,1066.9,6,250.0,224.05,1476.94,bank_transfer,pickup,5,Sin notas
+612,ORD-20231210-00612,92,2023-12-10,cancelado,4958.84,1,300.0,1041.36,6250.61,paypal,standard,0,Sin notas
+613,ORD-20230617-00613,323,2023-06-17,cancelado,1058.2,18,470.0,222.22,1559.94,debit_card,same_day,4,Sin notas
+614,ORD-20240709-00614,227,2024-07-09,pendiente,1680.87,2,30.0,352.98,2030.23,bank_transfer,standard,0,Nota del cliente: Dejar en portería
+615,ORD-20240223-00615,226,2024-02-23,enviado,1153.71,4,420.0,242.28,1769.84,debit_card,same_day,0,Sin notas
+616,ORD-20251213-00616,286,2025-12-13,procesando,2626.21,17,280.0,551.5,3011.25,bank_transfer,standard,8,Nota del cliente: Entregar por la tarde
+617,ORD-20230108-00617,256,2023-01-08,procesando,5512.42,2,100.0,1157.61,6659.78,cash_on_delivery,express,0,Sin notas
+618,ORD-20251126-00618,204,2025-11-26,entregado,528.66,10,380.0,111.02,966.81,paypal,express,0,Sin notas
+619,ORD-20240510-00619,14,2024-05-10,pendiente,2246.2,17,460.0,471.7,2796.05,credit_card,pickup,0,Nota del cliente: Envolver para regalo
+620,ORD-20230515-00620,168,2023-05-15,entregado,4451.92,13,460.0,934.9,5268.07,paypal,express,0,Sin notas
+621,ORD-20240714-00621,300,2024-07-14,procesando,3312.39,9,380.0,695.6,4089.87,bank_transfer,same_day,0,Sin notas
+622,ORD-20250204-00622,193,2025-02-04,entregado,833.52,15,20.0,175.04,903.53,credit_card,same_day,7,Nota del cliente: Envolver para regalo
+623,ORD-20250407-00623,265,2025-04-07,enviado,2530.47,0,220.0,531.4,3281.87,cash_on_delivery,standard,0,Sin notas
+624,ORD-20230817-00624,275,2023-08-17,pendiente,4440.82,12,350.0,932.57,5190.49,credit_card,same_day,2,Sin notas
+625,ORD-20241224-00625,275,2024-12-24,pendiente,2215.28,8,0.0,465.21,2503.27,bank_transfer,standard,0,Sin notas
+626,ORD-20241129-00626,115,2024-11-29,pendiente,2899.34,10,40.0,608.86,3258.27,paypal,same_day,0,Sin notas
+627,ORD-20250810-00627,128,2025-08-10,cancelado,4815.64,6,120.0,1011.28,5657.98,debit_card,same_day,0,Sin notas
+628,ORD-20251026-00628,277,2025-10-26,cancelado,4095.44,20,390.0,860.04,4526.39,paypal,same_day,0,Sin notas
+629,ORD-20250703-00629,39,2025-07-03,entregado,1983.58,16,250.0,416.55,2332.76,debit_card,standard,0,Sin notas
+630,ORD-20231102-00630,130,2023-11-02,pendiente,3429.74,17,290.0,720.25,3856.93,credit_card,pickup,0,Sin notas
+631,ORD-20250730-00631,275,2025-07-30,enviado,6052.03,9,250.0,1270.93,7028.28,credit_card,express,0,Sin notas
+632,ORD-20240331-00632,41,2024-03-31,pendiente,755.4,6,390.0,158.63,1258.71,credit_card,pickup,0,Sin notas
+633,ORD-20230702-00633,285,2023-07-02,entregado,1888.96,17,200.0,396.68,2164.52,bank_transfer,express,0,Sin notas
+634,ORD-20250131-00634,271,2025-01-31,enviado,2035.57,17,470.0,427.47,2586.99,debit_card,pickup,0,Sin notas
+635,ORD-20251206-00635,80,2025-12-06,procesando,2546.79,10,430.0,534.83,3256.94,bank_transfer,standard,0,Sin notas
+636,ORD-20241209-00636,75,2024-12-09,cancelado,3232.66,12,470.0,678.86,3993.6,paypal,express,0,Nota del cliente: Entregar por la tarde
+637,ORD-20240612-00637,81,2024-06-12,procesando,1796.76,20,30.0,377.32,1844.73,debit_card,same_day,0,Sin notas
+638,ORD-20251016-00638,3,2025-10-16,cancelado,567.53,2,180.0,119.18,855.36,bank_transfer,same_day,0,Nota del cliente: Envolver para regalo
+639,ORD-20250123-00639,309,2025-01-23,enviado,4455.07,14,260.0,935.56,5026.92,paypal,same_day,0,Sin notas
+640,ORD-20251122-00640,224,2025-11-22,enviado,1450.64,6,40.0,304.63,1708.23,cash_on_delivery,standard,0,Sin notas
+641,ORD-20231001-00641,103,2023-10-01,procesando,3096.78,7,260.0,650.32,3790.33,credit_card,pickup,0,Sin notas
+642,ORD-20250604-00642,284,2025-06-04,enviado,2832.73,3,160.0,594.87,3502.62,credit_card,standard,0,Sin notas
+643,ORD-20230315-00643,158,2023-03-15,entregado,1404.56,9,320.0,294.96,1893.11,cash_on_delivery,express,0,Nota del cliente: Envolver para regalo
+644,ORD-20250322-00644,297,2025-03-22,entregado,196.26,9,80.0,41.21,299.81,cash_on_delivery,same_day,0,Sin notas
+645,ORD-20230502-00645,138,2023-05-02,procesando,2814.8,13,440.0,591.11,3479.99,bank_transfer,same_day,3,Sin notas
+646,ORD-20250423-00646,140,2025-04-23,enviado,1391.84,1,140.0,292.29,1810.21,paypal,express,0,Sin notas
+647,ORD-20230630-00647,211,2023-06-30,enviado,1779.14,16,320.0,373.62,2188.1,debit_card,standard,0,Sin notas
+648,ORD-20240906-00648,166,2024-09-06,entregado,1043.33,15,190.0,219.1,1295.93,cash_on_delivery,standard,10,Sin notas
+649,ORD-20251207-00649,314,2025-12-07,pendiente,1070.68,2,370.0,224.84,1644.11,debit_card,pickup,4,Nota del cliente: Envolver para regalo
+650,ORD-20231007-00650,314,2023-10-07,procesando,1818.41,9,430.0,381.87,2466.62,paypal,same_day,0,Sin notas
+651,ORD-20251016-00651,100,2025-10-16,enviado,1979.77,16,170.0,415.75,2248.76,credit_card,pickup,2,Sin notas
+652,ORD-20230327-00652,69,2023-03-27,cancelado,4092.7,18,150.0,859.47,4365.48,cash_on_delivery,standard,0,Sin notas
+653,ORD-20250404-00653,216,2025-04-04,enviado,99.81,3,390.0,20.96,507.78,bank_transfer,same_day,0,Sin notas
+654,ORD-20250526-00654,77,2025-05-26,entregado,4330.76,1,90.0,909.46,5286.91,debit_card,standard,0,Sin notas
+655,ORD-20241018-00655,188,2024-10-18,entregado,3426.98,11,470.0,719.67,4239.68,credit_card,pickup,5,Sin notas
+656,ORD-20250328-00656,44,2025-03-28,procesando,729.8,0,20.0,153.26,903.06,paypal,same_day,0,Sin notas
+657,ORD-20231026-00657,301,2023-10-26,pendiente,961.36,6,310.0,201.89,1415.57,paypal,express,0,Sin notas
+658,ORD-20241118-00658,64,2024-11-18,enviado,1655.79,8,140.0,347.72,2011.05,bank_transfer,pickup,0,Sin notas
+659,ORD-20250801-00659,276,2025-08-01,pendiente,3060.06,5,250.0,642.61,3799.67,credit_card,standard,0,Sin notas
+660,ORD-20250326-00660,181,2025-03-26,entregado,3563.43,20,190.0,748.32,3789.06,bank_transfer,standard,0,Nota del cliente: Entregar por la tarde
+661,ORD-20251021-00661,244,2025-10-21,pendiente,437.33,3,340.0,91.84,856.05,cash_on_delivery,express,2,Sin notas
+662,ORD-20251120-00662,50,2025-11-20,enviado,881.1,16,10.0,185.03,935.15,debit_card,express,7,Sin notas
+663,ORD-20240309-00663,182,2024-03-09,entregado,3005.22,17,180.0,631.1,3305.43,credit_card,same_day,0,Sin notas
+664,ORD-20240911-00664,228,2024-09-11,pendiente,1095.95,5,130.0,230.15,1401.3,credit_card,standard,0,Nota del cliente: Envolver para regalo
+665,ORD-20231122-00665,78,2023-11-22,enviado,673.44,5,170.0,141.42,951.19,paypal,same_day,0,Sin notas
+666,ORD-20240904-00666,97,2024-09-04,enviado,1747.57,2,260.0,366.99,2339.61,debit_card,pickup,0,Nota del cliente: Entregar por la tarde
+667,ORD-20231101-00667,122,2023-11-01,procesando,258.23,3,50.0,54.23,354.71,credit_card,pickup,0,Sin notas
+668,ORD-20240530-00668,143,2024-05-30,procesando,1186.5,9,90.0,249.17,1418.89,credit_card,same_day,0,Sin notas
+669,ORD-20240911-00669,23,2024-09-11,enviado,925.64,17,250.0,194.38,1212.66,paypal,express,3,Sin notas
+670,ORD-20240102-00670,200,2024-01-02,enviado,4281.57,18,130.0,899.13,4540.02,paypal,same_day,0,Sin notas
+671,ORD-20230426-00671,228,2023-04-26,procesando,3457.84,19,310.0,726.15,3837.0,credit_card,pickup,0,Sin notas
+672,ORD-20230919-00672,320,2023-09-19,cancelado,448.4,9,90.0,94.16,592.2,bank_transfer,express,0,Sin notas
+673,ORD-20240219-00673,117,2024-02-19,cancelado,2126.79,1,160.0,446.63,2712.15,paypal,same_day,8,Nota del cliente: Entregar por la tarde
+674,ORD-20240421-00674,122,2024-04-21,cancelado,3306.47,18,360.0,694.36,3765.67,debit_card,same_day,3,Sin notas
+675,ORD-20240701-00675,117,2024-07-01,procesando,124.18,19,10.0,26.08,136.67,cash_on_delivery,standard,3,Sin notas
+676,ORD-20231021-00676,199,2023-10-21,procesando,2611.5,9,160.0,548.42,3084.89,credit_card,express,0,Sin notas
+677,ORD-20250427-00677,329,2025-04-27,entregado,4939.3,20,120.0,1037.25,5108.69,credit_card,standard,0,Sin notas
+678,ORD-20230621-00678,243,2023-06-21,entregado,3986.0,10,80.0,837.06,4504.46,bank_transfer,pickup,7,Sin notas
+679,ORD-20250831-00679,176,2025-08-31,enviado,4071.99,20,210.0,855.12,4322.71,credit_card,standard,10,Sin notas
+680,ORD-20250927-00680,162,2025-09-27,procesando,1121.0,12,440.0,235.41,1661.89,cash_on_delivery,express,0,Sin notas
+681,ORD-20250522-00681,279,2025-05-22,cancelado,3592.57,7,500.0,754.44,4595.53,cash_on_delivery,standard,0,Sin notas
+682,ORD-20251123-00682,305,2025-11-23,enviado,5375.67,14,240.0,1128.89,5991.97,credit_card,same_day,0,Sin notas
+683,ORD-20240624-00683,100,2024-06-24,entregado,1060.1,20,80.0,222.62,1150.7,bank_transfer,pickup,0,Sin notas
+684,ORD-20240728-00684,61,2024-07-28,procesando,3391.55,0,360.0,712.23,4463.78,debit_card,express,0,Sin notas
+685,ORD-20240130-00685,14,2024-01-30,entregado,2659.75,13,120.0,558.55,2992.53,credit_card,same_day,0,Sin notas
+686,ORD-20250915-00686,303,2025-09-15,procesando,1969.74,3,180.0,413.65,2504.3,cash_on_delivery,pickup,0,Sin notas
+687,ORD-20240521-00687,271,2024-05-21,procesando,3221.18,16,290.0,676.45,3672.24,debit_card,pickup,0,Sin notas
+688,ORD-20251002-00688,185,2025-10-02,cancelado,1991.76,17,110.0,418.27,2181.43,paypal,express,0,Sin notas
+689,ORD-20230326-00689,323,2023-03-26,procesando,1460.0,17,330.0,306.6,1848.4,bank_transfer,express,0,Sin notas
+690,ORD-20240108-00690,263,2024-01-08,entregado,4731.43,14,250.0,993.6,5312.63,paypal,standard,4,Sin notas
+691,ORD-20240109-00691,108,2024-01-09,pendiente,1803.16,14,350.0,378.66,2279.38,credit_card,pickup,0,Nota del cliente: Envolver para regalo
+692,ORD-20230328-00692,284,2023-03-28,pendiente,551.68,8,10.0,115.85,633.4,bank_transfer,express,0,Nota del cliente: Entregar por la tarde
+693,ORD-20230703-00693,216,2023-07-03,pendiente,989.1,18,190.0,207.71,1208.77,cash_on_delivery,same_day,0,Sin notas
+694,ORD-20230919-00694,4,2023-09-19,enviado,2122.06,5,360.0,445.63,2821.59,credit_card,express,0,Sin notas
+695,ORD-20231230-00695,54,2023-12-30,pendiente,410.37,16,150.0,86.18,580.89,bank_transfer,express,0,Nota del cliente: Dejar en portería
+696,ORD-20230603-00696,233,2023-06-03,enviado,3666.34,13,490.0,769.93,4449.65,cash_on_delivery,standard,0,Sin notas
+697,ORD-20250120-00697,267,2025-01-20,cancelado,1584.7,14,170.0,332.79,1865.63,credit_card,express,0,Sin notas
+698,ORD-20241223-00698,21,2024-12-23,enviado,4172.8,19,440.0,876.29,4696.26,bank_transfer,standard,0,Sin notas
+699,ORD-20250323-00699,139,2025-03-23,procesando,64.31,13,60.0,13.51,129.46,paypal,express,0,Sin notas
+700,ORD-20241117-00700,219,2024-11-17,enviado,3503.2,15,470.0,735.67,4183.39,debit_card,express,0,Nota del cliente: Entregar por la tarde
+701,ORD-20230921-00701,219,2023-09-21,entregado,317.04,16,450.0,66.58,782.89,cash_on_delivery,pickup,0,Sin notas
+702,ORD-20231012-00702,242,2023-10-12,pendiente,3027.41,4,240.0,635.76,3782.07,bank_transfer,pickup,0,Sin notas
+703,ORD-20230310-00703,20,2023-03-10,cancelado,1887.09,19,220.0,396.29,2144.83,credit_card,pickup,0,Sin notas
+704,ORD-20250528-00704,10,2025-05-28,procesando,2503.59,5,230.0,525.75,3134.16,credit_card,standard,0,Sin notas
+705,ORD-20230317-00705,100,2023-03-17,entregado,2238.98,9,300.0,470.19,2807.66,credit_card,pickup,0,Sin notas
+706,ORD-20230627-00706,224,2023-06-27,enviado,3291.61,15,250.0,691.24,3739.11,bank_transfer,pickup,0,Nota del cliente: Envolver para regalo
+707,ORD-20230417-00707,15,2023-04-17,entregado,4337.86,5,50.0,910.95,5081.92,cash_on_delivery,express,5,Sin notas
+708,ORD-20240506-00708,186,2024-05-06,procesando,272.58,19,60.0,57.24,338.03,cash_on_delivery,standard,0,Sin notas
+709,ORD-20250906-00709,185,2025-09-06,entregado,1641.48,19,480.0,344.71,2154.31,cash_on_delivery,same_day,0,Nota del cliente: Llamar antes
+710,ORD-20240911-00710,305,2024-09-11,enviado,4462.3,7,260.0,937.08,5347.02,paypal,standard,0,Sin notas
+711,ORD-20230419-00711,165,2023-04-19,procesando,823.2,6,20.0,172.87,966.68,bank_transfer,standard,5,Sin notas
+712,ORD-20241218-00712,282,2024-12-18,enviado,4552.09,14,120.0,955.94,4990.74,credit_card,standard,3,Sin notas
+713,ORD-20251123-00713,307,2025-11-23,procesando,2520.98,4,400.0,529.41,3349.55,cash_on_delivery,standard,0,Nota del cliente: Envolver para regalo
+714,ORD-20251005-00714,222,2025-10-05,pendiente,2284.64,10,490.0,479.77,3025.95,paypal,same_day,7,Sin notas
+715,ORD-20250504-00715,272,2025-05-04,pendiente,2236.22,10,500.0,469.61,2982.21,cash_on_delivery,standard,0,Sin notas
+716,ORD-20250130-00716,21,2025-01-30,pendiente,5848.95,7,40.0,1228.28,6707.8,credit_card,standard,0,Sin notas
+717,ORD-20240711-00717,5,2024-07-11,entregado,825.5,18,380.0,173.36,1230.27,credit_card,pickup,0,Sin notas
+718,ORD-20250403-00718,161,2025-04-03,entregado,2594.14,8,90.0,544.77,3021.38,credit_card,express,0,Sin notas
+719,ORD-20240320-00719,253,2024-03-20,enviado,998.68,8,80.0,209.72,1208.51,credit_card,standard,0,Sin notas
+720,ORD-20230411-00720,125,2023-04-11,entregado,3229.39,14,120.0,678.17,3575.45,cash_on_delivery,pickup,0,Sin notas
+721,ORD-20240126-00721,180,2024-01-26,entregado,3706.6,7,110.0,778.39,4335.53,paypal,pickup,0,Sin notas
+722,ORD-20251018-00722,307,2025-10-18,pendiente,3188.66,5,110.0,669.62,3808.85,credit_card,standard,0,Nota del cliente: Dejar en portería
+723,ORD-20230729-00723,300,2023-07-29,pendiente,254.8,13,450.0,53.51,725.19,debit_card,same_day,3,Sin notas
+724,ORD-20230219-00724,66,2023-02-19,pendiente,1460.0,13,220.0,306.6,1796.8,bank_transfer,pickup,4,Sin notas
+725,ORD-20250224-00725,158,2025-02-24,entregado,1907.46,15,10.0,400.57,2031.91,cash_on_delivery,standard,0,Sin notas
+726,ORD-20250205-00726,298,2025-02-05,entregado,413.91,3,350.0,86.92,838.41,debit_card,express,0,Sin notas
+727,ORD-20251217-00727,243,2025-12-17,entregado,3394.63,12,260.0,712.87,3960.14,bank_transfer,standard,0,Nota del cliente: Dejar en portería
+728,ORD-20240824-00728,79,2024-08-24,entregado,3511.36,0,490.0,737.39,4738.75,cash_on_delivery,express,0,Sin notas
+729,ORD-20250222-00729,73,2025-02-22,procesando,196.05,15,190.0,41.17,397.81,debit_card,standard,0,Sin notas
+730,ORD-20240802-00730,243,2024-08-02,pendiente,1612.44,7,80.0,338.61,1918.18,bank_transfer,same_day,7,Sin notas
+731,ORD-20240224-00731,31,2024-02-24,entregado,1015.28,20,370.0,213.21,1395.43,debit_card,pickup,0,Sin notas
+732,ORD-20251121-00732,3,2025-11-21,cancelado,2125.64,16,100.0,446.38,2331.92,paypal,same_day,1,Sin notas
+733,ORD-20230102-00733,306,2023-01-02,pendiente,128.62,11,20.0,27.01,161.48,credit_card,standard,7,Sin notas
+734,ORD-20250621-00734,67,2025-06-21,entregado,1482.24,9,80.0,311.27,1740.11,bank_transfer,standard,0,Sin notas
+735,ORD-20240504-00735,169,2024-05-04,entregado,5191.51,3,260.0,1090.22,6385.98,paypal,standard,0,Sin notas
+736,ORD-20230907-00736,293,2023-09-07,pendiente,1749.32,6,290.0,367.36,2301.72,debit_card,standard,0,Nota del cliente: Llamar antes
+737,ORD-20230409-00737,107,2023-04-09,entregado,397.23,10,50.0,83.42,490.93,debit_card,pickup,0,Sin notas
+738,ORD-20240903-00738,88,2024-09-03,procesando,4384.9,10,230.0,920.83,5097.24,bank_transfer,standard,0,Sin notas
+739,ORD-20251124-00739,173,2025-11-24,cancelado,3618.88,20,180.0,759.96,3835.06,credit_card,express,8,Sin notas
+740,ORD-20250414-00740,281,2025-04-14,procesando,628.14,0,150.0,131.91,910.05,credit_card,standard,0,Sin notas
+741,ORD-20251124-00741,171,2025-11-24,entregado,5231.24,19,500.0,1098.56,5835.86,paypal,same_day,0,Sin notas
+742,ORD-20240104-00742,303,2024-01-04,enviado,1832.5,6,140.0,384.83,2247.38,debit_card,same_day,0,Sin notas
+743,ORD-20230318-00743,24,2023-03-18,procesando,2354.78,4,290.0,494.5,3045.09,debit_card,express,0,Sin notas
+744,ORD-20230827-00744,238,2023-08-27,pendiente,2978.42,16,300.0,625.47,3427.34,credit_card,express,0,Sin notas
+745,ORD-20230710-00745,6,2023-07-10,enviado,974.63,2,130.0,204.67,1289.81,debit_card,express,7,Sin notas
+746,ORD-20250226-00746,328,2025-02-26,enviado,2320.31,10,380.0,487.27,2955.55,cash_on_delivery,pickup,7,Sin notas
+747,ORD-20251028-00747,196,2025-10-28,cancelado,2071.24,3,340.0,434.96,2784.06,debit_card,pickup,0,Nota del cliente: Llamar antes
+748,ORD-20250530-00748,117,2025-05-30,pendiente,1568.64,13,50.0,329.41,1744.13,debit_card,same_day,0,Sin notas
+749,ORD-20240428-00749,42,2024-04-28,pendiente,3983.02,10,300.0,836.43,4721.15,cash_on_delivery,same_day,0,Sin notas
+750,ORD-20230613-00750,255,2023-06-13,procesando,659.21,11,40.0,138.43,765.13,debit_card,pickup,7,Sin notas
+751,ORD-20240323-00751,189,2024-03-23,cancelado,3049.83,17,490.0,640.46,3661.82,paypal,express,6,Sin notas
+752,ORD-20240823-00752,231,2024-08-23,enviado,285.31,3,80.0,59.92,416.67,credit_card,standard,0,Sin notas
+753,ORD-20241219-00753,147,2024-12-19,enviado,1585.65,12,370.0,332.99,2098.36,bank_transfer,same_day,0,Sin notas
+754,ORD-20241026-00754,232,2024-10-26,cancelado,3221.12,19,200.0,676.44,3485.55,paypal,same_day,0,Nota del cliente: Dejar en portería
+755,ORD-20231004-00755,331,2023-10-04,procesando,1388.46,3,470.0,291.58,2108.39,credit_card,standard,0,Sin notas
+756,ORD-20250115-00756,87,2025-01-15,cancelado,4390.55,7,230.0,922.02,5235.23,credit_card,pickup,2,Nota del cliente: Envolver para regalo
+757,ORD-20251204-00757,158,2025-12-04,procesando,2055.18,17,150.0,431.59,2287.39,debit_card,express,0,Nota del cliente: Dejar en portería
+758,ORD-20230710-00758,95,2023-07-10,procesando,1040.88,12,410.0,218.58,1544.55,paypal,pickup,0,Nota del cliente: Llamar antes
+759,ORD-20231121-00759,309,2023-11-21,cancelado,123.4,8,360.0,25.91,499.44,credit_card,pickup,3,Sin notas
+760,ORD-20240410-00760,194,2024-04-10,cancelado,1177.32,16,70.0,247.24,1306.19,credit_card,standard,0,Sin notas
+761,ORD-20231021-00761,252,2023-10-21,procesando,616.12,10,360.0,129.39,1043.9,debit_card,pickup,0,Sin notas
+762,ORD-20250104-00762,228,2025-01-04,pendiente,5954.18,4,370.0,1250.38,7336.39,paypal,standard,0,Nota del cliente: Llamar antes
+763,ORD-20241111-00763,188,2024-11-11,entregado,1368.41,6,50.0,287.37,1623.68,credit_card,same_day,0,Sin notas
+764,ORD-20250402-00764,230,2025-04-02,cancelado,2818.5,8,270.0,591.89,3454.91,cash_on_delivery,standard,0,Sin notas
+765,ORD-20241102-00765,59,2024-11-02,cancelado,3690.9,10,460.0,775.09,4556.9,debit_card,pickup,0,Sin notas
+766,ORD-20241118-00766,60,2024-11-18,cancelado,5097.55,18,80.0,1070.49,5330.48,debit_card,pickup,0,Sin notas
+767,ORD-20240202-00767,171,2024-02-02,cancelado,3861.36,3,410.0,810.89,4966.41,credit_card,express,0,Sin notas
+768,ORD-20250127-00768,329,2025-01-27,cancelado,4774.86,0,220.0,1002.72,5997.58,credit_card,pickup,0,Sin notas
+769,ORD-20250703-00769,319,2025-07-03,cancelado,4805.29,16,180.0,1009.11,5225.55,credit_card,same_day,7,Sin notas
+770,ORD-20250210-00770,149,2025-02-10,pendiente,2067.03,8,450.0,434.08,2785.75,cash_on_delivery,standard,0,Sin notas
+771,ORD-20230403-00771,68,2023-04-03,enviado,823.57,6,190.0,172.95,1137.11,bank_transfer,pickup,0,Sin notas
+772,ORD-20240118-00772,110,2024-01-18,entregado,1996.95,20,250.0,419.36,2266.92,paypal,pickup,6,Sin notas
+773,ORD-20250511-00773,236,2025-05-11,entregado,2790.12,14,430.0,585.93,3415.43,credit_card,pickup,0,Sin notas
+774,ORD-20240819-00774,166,2024-08-19,pendiente,3880.71,0,240.0,814.95,4935.66,credit_card,pickup,0,Nota del cliente: Envolver para regalo
+775,ORD-20250621-00775,240,2025-06-21,enviado,4738.13,5,150.0,995.01,5646.23,paypal,same_day,0,Nota del cliente: Llamar antes
+776,ORD-20240521-00776,255,2024-05-21,entregado,362.79,7,220.0,76.19,633.58,paypal,express,0,Sin notas
+777,ORD-20241008-00777,188,2024-10-08,pendiente,4783.91,11,420.0,1004.62,5682.3,credit_card,standard,0,Sin notas
+778,ORD-20250414-00778,293,2025-04-14,pendiente,2371.84,5,240.0,498.09,2991.34,cash_on_delivery,same_day,0,Nota del cliente: Envolver para regalo
+779,ORD-20241109-00779,35,2024-11-09,pendiente,2256.38,0,220.0,473.84,2950.22,cash_on_delivery,pickup,0,Sin notas
+780,ORD-20230530-00780,243,2023-05-30,entregado,1245.92,13,250.0,261.64,1595.59,credit_card,pickup,0,Nota del cliente: Envolver para regalo
+781,ORD-20230909-00781,91,2023-09-09,cancelado,3024.15,12,200.0,635.07,3496.32,debit_card,pickup,0,Sin notas
+782,ORD-20240527-00782,201,2024-05-27,procesando,2106.61,19,100.0,442.39,2248.74,paypal,express,0,Sin notas
+783,ORD-20230625-00783,140,2023-06-25,procesando,3992.11,1,80.0,838.34,4870.53,debit_card,pickup,10,Sin notas
+784,ORD-20250405-00784,40,2025-04-05,procesando,69.1,19,180.0,14.51,250.48,paypal,standard,0,Sin notas
+785,ORD-20241207-00785,110,2024-12-07,entregado,2967.27,17,150.0,623.13,3235.96,credit_card,standard,5,Sin notas
+786,ORD-20241203-00786,156,2024-12-03,pendiente,5073.11,12,30.0,1065.35,5559.69,cash_on_delivery,same_day,0,Sin notas
+787,ORD-20240408-00787,10,2024-04-08,cancelado,292.78,1,330.0,61.48,681.33,cash_on_delivery,express,0,Sin notas
+788,ORD-20241101-00788,235,2024-11-01,procesando,1914.6,2,280.0,402.07,2558.38,cash_on_delivery,pickup,0,Nota del cliente: Envolver para regalo
+789,ORD-20240529-00789,312,2024-05-29,entregado,1993.92,17,10.0,418.72,2083.67,credit_card,pickup,0,Sin notas
+790,ORD-20230911-00790,35,2023-09-11,enviado,761.42,8,120.0,159.9,980.41,bank_transfer,express,5,Sin notas
+791,ORD-20231030-00791,204,2023-10-30,entregado,2573.05,2,220.0,540.34,3281.93,cash_on_delivery,pickup,0,Nota del cliente: Llamar antes
+792,ORD-20250825-00792,23,2025-08-25,pendiente,695.01,3,130.0,145.95,950.11,cash_on_delivery,express,8,Nota del cliente: Envolver para regalo
+793,ORD-20230124-00793,148,2023-01-24,enviado,4654.03,18,160.0,977.35,4953.65,debit_card,same_day,3,Sin notas
+794,ORD-20250916-00794,46,2025-09-16,enviado,2081.0,4,310.0,437.01,2744.77,debit_card,express,0,Sin notas
+795,ORD-20240621-00795,217,2024-06-21,enviado,2365.12,4,90.0,496.68,2857.2,cash_on_delivery,standard,0,Sin notas
+796,ORD-20231106-00796,257,2023-11-06,entregado,3390.9,7,40.0,712.09,3905.63,credit_card,pickup,9,Sin notas
+797,ORD-20250212-00797,93,2025-02-12,entregado,730.0,9,50.0,153.3,867.6,debit_card,same_day,0,Nota del cliente: Envolver para regalo
+798,ORD-20241218-00798,115,2024-12-18,procesando,1158.63,7,490.0,243.31,1810.84,paypal,express,0,Nota del cliente: Entregar por la tarde
+799,ORD-20231001-00799,146,2023-10-01,enviado,2513.68,4,250.0,527.87,3191.0,debit_card,pickup,0,Sin notas
+800,ORD-20231016-00800,150,2023-10-16,enviado,416.76,9,110.0,87.52,576.77,cash_on_delivery,standard,0,Sin notas
+801,ORD-20250429-00801,307,2025-04-29,pendiente,949.2,10,110.0,199.33,1163.61,credit_card,same_day,0,Sin notas
+802,ORD-20240924-00802,288,2024-09-24,entregado,1862.59,12,260.0,391.14,2290.22,debit_card,express,0,Sin notas
+803,ORD-20250830-00803,127,2025-08-30,entregado,695.6,7,310.0,146.08,1102.99,paypal,standard,0,Sin notas
+804,ORD-20230823-00804,238,2023-08-23,procesando,2392.17,8,440.0,502.36,3143.16,debit_card,pickup,0,Nota del cliente: Entregar por la tarde
+805,ORD-20230111-00805,282,2023-01-11,enviado,4037.78,11,180.0,847.93,4621.55,bank_transfer,standard,0,Sin notas
+806,ORD-20251201-00806,162,2025-12-01,cancelado,2631.7,3,390.0,552.66,3495.41,credit_card,same_day,0,Nota del cliente: Envolver para regalo
+807,ORD-20250921-00807,298,2025-09-21,enviado,588.66,17,350.0,123.62,962.21,debit_card,pickup,0,Sin notas
+808,ORD-20251206-00808,183,2025-12-06,entregado,1572.51,20,320.0,330.23,1908.24,cash_on_delivery,express,0,Sin notas
+809,ORD-20230214-00809,327,2023-02-14,pendiente,1312.44,12,390.0,275.61,1820.56,debit_card,same_day,5,Sin notas
+810,ORD-20250703-00810,85,2025-07-03,entregado,2321.0,10,60.0,487.41,2636.31,bank_transfer,pickup,3,Sin notas
+811,ORD-20251013-00811,90,2025-10-13,cancelado,1796.96,7,140.0,377.36,2188.53,credit_card,same_day,0,Sin notas
+812,ORD-20250529-00812,28,2025-05-29,enviado,2433.68,9,140.0,511.07,2865.72,debit_card,standard,0,Sin notas
+813,ORD-20250116-00813,77,2025-01-16,pendiente,950.82,6,330.0,199.67,1423.44,cash_on_delivery,standard,0,Sin notas
+814,ORD-20230619-00814,272,2023-06-19,pendiente,142.02,10,230.0,29.82,387.64,paypal,standard,0,Sin notas
+815,ORD-20230310-00815,215,2023-03-10,procesando,4372.17,6,300.0,918.16,5328.0,debit_card,pickup,0,Sin notas
+816,ORD-20240712-00816,64,2024-07-12,enviado,4644.25,17,440.0,975.29,5270.02,credit_card,same_day,0,Sin notas
+817,ORD-20230424-00817,222,2023-04-24,enviado,2578.44,12,420.0,541.47,3230.5,cash_on_delivery,pickup,0,Sin notas
+818,ORD-20230124-00818,266,2023-01-24,procesando,3680.86,12,150.0,772.98,4162.14,bank_transfer,express,0,Sin notas
+819,ORD-20240528-00819,252,2024-05-28,cancelado,5974.54,9,280.0,1254.65,6971.48,debit_card,standard,0,Sin notas
+820,ORD-20250326-00820,112,2025-03-26,pendiente,1463.64,14,70.0,307.36,1636.09,credit_card,express,10,Nota del cliente: Entregar por la tarde
+821,ORD-20241126-00821,255,2024-11-26,enviado,2989.33,17,180.0,627.76,3288.9,paypal,same_day,0,Sin notas
+822,ORD-20230204-00822,20,2023-02-04,entregado,4895.11,6,440.0,1027.97,6069.37,bank_transfer,same_day,0,Sin notas
+823,ORD-20240329-00823,93,2024-03-29,entregado,5129.81,18,370.0,1077.26,5653.7,paypal,same_day,0,Sin notas
+824,ORD-20250406-00824,203,2025-04-06,enviado,2068.31,4,390.0,434.35,2809.93,paypal,standard,8,Sin notas
+825,ORD-20230204-00825,183,2023-02-04,procesando,5458.98,14,370.0,1146.39,6211.11,bank_transfer,same_day,0,Nota del cliente: Entregar por la tarde
+826,ORD-20240530-00826,185,2024-05-30,cancelado,5611.41,5,470.0,1178.4,6979.24,credit_card,express,0,Sin notas
+827,ORD-20230913-00827,314,2023-09-13,pendiente,583.9,0,20.0,122.62,726.52,cash_on_delivery,standard,0,Sin notas
+828,ORD-20250411-00828,195,2025-04-11,pendiente,5499.7,11,490.0,1154.94,6539.67,paypal,express,0,Nota del cliente: Dejar en portería
+829,ORD-20251212-00829,117,2025-12-12,cancelado,2156.86,12,70.0,452.94,2420.98,cash_on_delivery,pickup,10,Sin notas
+830,ORD-20240121-00830,110,2024-01-21,entregado,1541.38,9,0.0,323.69,1726.35,cash_on_delivery,pickup,0,Sin notas
+831,ORD-20240109-00831,315,2024-01-09,enviado,5863.94,7,130.0,1231.43,6814.89,cash_on_delivery,same_day,5,Sin notas
+832,ORD-20230727-00832,199,2023-07-27,enviado,4397.26,18,490.0,923.42,5019.17,cash_on_delivery,express,0,Nota del cliente: Envolver para regalo
+833,ORD-20240915-00833,148,2024-09-15,pendiente,248.36,14,50.0,52.16,315.75,paypal,pickup,0,Sin notas
+834,ORD-20240818-00834,263,2024-08-18,procesando,3367.6,6,0.0,707.2,3872.74,debit_card,standard,1,Nota del cliente: Llamar antes
+835,ORD-20240924-00835,132,2024-09-24,enviado,4115.63,15,210.0,864.28,4572.57,cash_on_delivery,standard,0,Sin notas
+836,ORD-20241005-00836,214,2024-10-05,enviado,352.89,1,460.0,74.11,883.47,debit_card,same_day,0,Sin notas
+837,ORD-20240318-00837,152,2024-03-18,entregado,2677.68,7,40.0,562.31,3092.55,cash_on_delivery,standard,0,Sin notas
+838,ORD-20230214-00838,99,2023-02-14,cancelado,4812.13,0,70.0,1010.55,5892.68,debit_card,same_day,0,Sin notas
+839,ORD-20250224-00839,80,2025-02-24,enviado,3031.26,5,450.0,636.56,3966.26,cash_on_delivery,express,0,Nota del cliente: Llamar antes
+840,ORD-20230618-00840,106,2023-06-18,entregado,3147.36,2,240.0,660.95,3985.36,bank_transfer,same_day,4,Sin notas
+841,ORD-20240716-00841,156,2024-07-16,procesando,570.62,20,30.0,119.83,606.33,credit_card,express,0,Sin notas
+842,ORD-20240527-00842,205,2024-05-27,enviado,3422.97,3,50.0,718.82,4089.1,cash_on_delivery,same_day,0,Sin notas
+843,ORD-20230911-00843,209,2023-09-11,pendiente,759.65,14,160.0,159.53,972.83,cash_on_delivery,pickup,0,Sin notas
+844,ORD-20250902-00844,280,2025-09-02,enviado,3137.2,9,400.0,658.81,3913.66,credit_card,same_day,5,Nota del cliente: Dejar en portería
+845,ORD-20231226-00845,127,2023-12-26,enviado,2426.2,12,190.0,509.5,2834.56,paypal,same_day,0,Sin notas
+846,ORD-20240113-00846,145,2024-01-13,enviado,4349.37,10,360.0,913.37,5187.8,cash_on_delivery,same_day,0,Sin notas
+847,ORD-20230526-00847,146,2023-05-26,procesando,5111.38,7,300.0,1073.39,6126.97,bank_transfer,same_day,0,Sin notas
+848,ORD-20250524-00848,249,2025-05-24,pendiente,5694.77,8,420.0,1195.9,6855.09,debit_card,standard,0,Sin notas
+849,ORD-20241130-00849,258,2024-11-30,pendiente,551.4,8,10.0,115.79,633.08,credit_card,pickup,0,Sin notas
+850,ORD-20240823-00850,322,2024-08-23,enviado,433.12,14,90.0,90.96,553.44,paypal,same_day,0,Sin notas
+851,ORD-20250608-00851,96,2025-06-08,entregado,4630.59,6,60.0,972.42,5385.17,cash_on_delivery,express,0,Nota del cliente: Entregar por la tarde
+852,ORD-20240316-00852,207,2024-03-16,enviado,5281.67,15,130.0,1109.15,5728.57,bank_transfer,pickup,0,Sin notas
+853,ORD-20250516-00853,91,2025-05-16,procesando,2832.3,11,460.0,594.78,3575.53,debit_card,standard,0,Sin notas
+854,ORD-20231003-00854,255,2023-10-03,entregado,1351.1,5,170.0,283.73,1737.28,debit_card,express,0,Sin notas
+855,ORD-20240123-00855,186,2024-01-23,entregado,2218.33,5,0.0,465.85,2573.26,bank_transfer,standard,0,Sin notas
+856,ORD-20230101-00856,188,2023-01-01,cancelado,190.89,2,400.0,40.09,627.16,debit_card,express,2,Sin notas
+857,ORD-20241127-00857,283,2024-11-27,enviado,4558.94,1,350.0,957.38,5820.73,paypal,pickup,0,Sin notas
+858,ORD-20241005-00858,276,2024-10-05,pendiente,252.2,8,250.0,52.96,534.98,cash_on_delivery,express,0,Nota del cliente: Llamar antes
+859,ORD-20230817-00859,299,2023-08-17,enviado,535.52,9,370.0,112.46,969.78,paypal,same_day,0,Sin notas
+860,ORD-20251115-00860,127,2025-11-15,enviado,3308.56,13,0.0,694.8,3573.25,debit_card,pickup,0,Sin notas
+861,ORD-20251211-00861,306,2025-12-11,cancelado,3223.74,14,360.0,676.99,3809.41,cash_on_delivery,express,0,Sin notas
+862,ORD-20230927-00862,26,2023-09-27,procesando,157.55,20,90.0,33.09,249.13,paypal,standard,3,Sin notas
+863,ORD-20251119-00863,303,2025-11-19,enviado,4176.24,10,390.0,877.01,5025.63,bank_transfer,same_day,0,Nota del cliente: Dejar en portería
+864,ORD-20250717-00864,218,2025-07-17,cancelado,2311.77,8,160.0,485.47,2772.3,cash_on_delivery,pickup,0,Sin notas
+865,ORD-20230112-00865,60,2023-01-12,pendiente,3503.24,6,400.0,735.68,4428.73,bank_transfer,same_day,0,Sin notas
+866,ORD-20230530-00866,297,2023-05-30,enviado,1968.04,20,340.0,413.29,2327.72,bank_transfer,express,0,Sin notas
+867,ORD-20230704-00867,6,2023-07-04,cancelado,2064.84,2,380.0,433.62,2837.16,paypal,standard,9,Sin notas
+868,ORD-20251107-00868,200,2025-11-07,entregado,2311.34,11,360.0,485.38,2902.47,paypal,standard,0,Sin notas
+869,ORD-20241127-00869,5,2024-11-27,entregado,550.45,12,110.0,115.59,709.99,cash_on_delivery,express,3,Nota del cliente: Llamar antes
+870,ORD-20230301-00870,15,2023-03-01,enviado,738.02,15,110.0,154.98,892.3,credit_card,same_day,5,Sin notas
+871,ORD-20231020-00871,290,2023-10-20,entregado,463.39,14,410.0,97.31,905.83,credit_card,same_day,0,Nota del cliente: Entregar por la tarde
+872,ORD-20250414-00872,77,2025-04-14,entregado,896.33,17,170.0,188.23,1102.18,paypal,pickup,0,Sin notas
+873,ORD-20251202-00873,227,2025-12-02,entregado,327.1,13,180.0,68.69,533.27,paypal,standard,0,Sin notas
+874,ORD-20231003-00874,124,2023-10-03,enviado,1547.12,9,150.0,324.9,1882.78,cash_on_delivery,same_day,0,Sin notas
+875,ORD-20250209-00875,202,2025-02-09,pendiente,5539.13,11,440.0,1163.22,6533.05,paypal,pickup,8,Sin notas
+876,ORD-20240921-00876,192,2024-09-21,entregado,2059.2,14,220.0,432.43,2423.34,cash_on_delivery,same_day,0,Sin notas
+877,ORD-20240720-00877,237,2024-07-20,pendiente,5655.08,7,440.0,1187.57,6886.79,cash_on_delivery,standard,0,Sin notas
+878,ORD-20250201-00878,72,2025-02-01,entregado,844.86,16,180.0,177.42,1067.1,cash_on_delivery,standard,0,Sin notas
+879,ORD-20250614-00879,159,2025-06-14,entregado,3781.35,11,230.0,794.08,4389.48,paypal,express,4,Sin notas
+880,ORD-20230910-00880,208,2023-09-10,procesando,3333.64,7,40.0,700.06,3840.35,debit_card,pickup,0,Sin notas
+881,ORD-20241025-00881,238,2024-10-25,procesando,487.88,1,330.0,102.45,915.45,debit_card,express,0,Sin notas
+882,ORD-20231001-00882,197,2023-10-01,procesando,1456.66,9,320.0,305.9,1951.46,debit_card,standard,0,Sin notas
+883,ORD-20230212-00883,169,2023-02-12,procesando,2240.93,19,360.0,470.6,2645.75,bank_transfer,pickup,0,Sin notas
+884,ORD-20240402-00884,330,2024-04-02,entregado,2650.47,14,120.0,556.6,2956.0,paypal,standard,0,Sin notas
+885,ORD-20250926-00885,253,2025-09-26,procesando,3402.63,14,490.0,714.55,4130.81,credit_card,pickup,4,Sin notas
+886,ORD-20240114-00886,269,2024-01-14,enviado,2094.47,7,260.0,439.84,2647.7,debit_card,standard,0,Sin notas
+887,ORD-20250303-00887,193,2025-03-03,pendiente,2175.54,19,240.0,456.86,2459.05,bank_transfer,express,4,Sin notas
+888,ORD-20231111-00888,320,2023-11-11,cancelado,3169.0,7,450.0,665.49,4062.66,credit_card,pickup,8,Sin notas
+889,ORD-20250905-00889,249,2025-09-05,entregado,2553.38,14,290.0,536.21,3022.12,cash_on_delivery,same_day,0,Nota del cliente: Llamar antes
+890,ORD-20230218-00890,272,2023-02-18,entregado,2526.83,11,80.0,530.63,2859.51,credit_card,express,0,Sin notas
+891,ORD-20250328-00891,273,2025-03-28,pendiente,2785.31,1,0.0,584.92,3342.38,credit_card,pickup,0,Sin notas
+892,ORD-20241005-00892,257,2024-10-05,cancelado,2282.4,1,400.0,479.3,3138.88,cash_on_delivery,pickup,0,Sin notas
+893,ORD-20250413-00893,309,2025-04-13,pendiente,1591.19,2,440.0,334.15,2333.52,cash_on_delivery,express,0,Sin notas
+894,ORD-20231227-00894,279,2023-12-27,pendiente,1676.66,1,350.0,352.1,2361.99,cash_on_delivery,standard,0,Sin notas
+895,ORD-20240412-00895,262,2024-04-12,cancelado,2541.96,9,60.0,533.81,2906.99,bank_transfer,pickup,0,Sin notas
+896,ORD-20250204-00896,280,2025-02-04,pendiente,3344.01,11,460.0,702.24,4138.41,credit_card,pickup,3,Sin notas
+897,ORD-20250731-00897,249,2025-07-31,cancelado,3740.32,18,300.0,785.47,4152.53,debit_card,same_day,0,Sin notas
+898,ORD-20230519-00898,83,2023-05-19,procesando,1364.13,11,320.0,286.47,1820.55,cash_on_delivery,pickup,0,Sin notas
+899,ORD-20250802-00899,226,2025-08-02,procesando,3067.07,11,10.0,644.08,3383.77,paypal,standard,2,Sin notas
+900,ORD-20231202-00900,80,2023-12-02,pendiente,3194.53,19,230.0,670.85,3488.42,paypal,pickup,0,Sin notas
+901,ORD-20250709-00901,103,2025-07-09,pendiente,602.4,12,200.0,126.5,856.61,bank_transfer,standard,5,Nota del cliente: Entregar por la tarde
+902,ORD-20230928-00902,207,2023-09-28,entregado,803.28,12,330.0,168.69,1205.58,cash_on_delivery,pickup,0,Sin notas
+903,ORD-20250624-00903,62,2025-06-24,cancelado,977.52,11,490.0,205.28,1565.27,cash_on_delivery,same_day,4,Sin notas
+904,ORD-20250405-00904,121,2025-04-05,procesando,2572.95,6,360.0,540.32,3318.89,bank_transfer,same_day,1,Nota del cliente: Entregar por la tarde
+905,ORD-20251103-00905,296,2025-11-03,entregado,3503.21,18,70.0,735.67,3678.3,paypal,standard,0,Sin notas
+906,ORD-20250703-00906,7,2025-07-03,cancelado,248.36,18,290.0,52.16,545.82,paypal,standard,1,Sin notas
+907,ORD-20240919-00907,79,2024-09-19,enviado,616.12,4,150.0,129.39,870.87,bank_transfer,standard,0,Sin notas
+908,ORD-20230211-00908,71,2023-02-11,pendiente,4286.84,3,470.0,900.24,5528.47,debit_card,same_day,0,Sin notas
+909,ORD-20240118-00909,315,2024-01-18,procesando,2336.59,20,210.0,490.68,2569.95,bank_transfer,pickup,9,Sin notas
+910,ORD-20251202-00910,53,2025-12-02,pendiente,1290.69,10,410.0,271.04,1842.66,paypal,express,0,Sin notas
+911,ORD-20251114-00911,79,2025-11-14,procesando,2222.66,10,160.0,466.76,2627.15,cash_on_delivery,standard,0,Sin notas
+912,ORD-20250626-00912,176,2025-06-26,pendiente,1011.76,20,200.0,212.47,1221.88,cash_on_delivery,same_day,0,Sin notas
+913,ORD-20240710-00913,158,2024-07-10,entregado,2944.17,1,420.0,618.28,3953.01,bank_transfer,standard,0,Sin notas
+914,ORD-20240405-00914,73,2024-04-05,pendiente,2256.35,8,370.0,473.83,2919.67,bank_transfer,standard,0,Sin notas
+915,ORD-20231116-00915,144,2023-11-16,procesando,2211.63,1,80.0,464.44,2733.95,credit_card,express,0,Nota del cliente: Envolver para regalo
+916,ORD-20241027-00916,95,2024-10-27,cancelado,4428.16,3,450.0,929.91,5675.23,paypal,express,4,Sin notas
+917,ORD-20230125-00917,256,2023-01-25,entregado,1815.3,15,180.0,381.21,2104.22,cash_on_delivery,express,0,Sin notas
+918,ORD-20240820-00918,251,2024-08-20,cancelado,2768.14,17,340.0,581.31,3218.87,bank_transfer,pickup,3,Nota del cliente: Dejar en portería
+919,ORD-20231020-00919,11,2023-10-20,pendiente,6971.61,13,170.0,1464.04,7699.34,cash_on_delivery,standard,0,Sin notas
+920,ORD-20231106-00920,226,2023-11-06,cancelado,837.52,5,430.0,175.88,1401.52,bank_transfer,standard,0,Sin notas
+921,ORD-20250731-00921,300,2025-07-31,cancelado,2420.79,3,290.0,508.37,3146.54,paypal,standard,0,Sin notas
+922,ORD-20230928-00922,94,2023-09-28,entregado,346.93,17,90.0,72.86,450.81,debit_card,express,0,Nota del cliente: Envolver para regalo
+923,ORD-20240819-00923,292,2024-08-19,pendiente,138.2,16,490.0,29.02,635.11,debit_card,same_day,3,Sin notas
+924,ORD-20250616-00924,163,2025-06-16,entregado,1731.28,15,60.0,363.57,1895.16,credit_card,standard,0,Sin notas
+925,ORD-20240304-00925,90,2024-03-04,cancelado,657.57,5,410.0,138.09,1172.78,cash_on_delivery,express,0,Sin notas
+926,ORD-20240518-00926,74,2024-05-18,enviado,4314.61,0,140.0,906.07,5360.68,bank_transfer,same_day,0,Sin notas
+927,ORD-20231130-00927,325,2023-11-30,procesando,4544.55,7,300.0,954.36,5480.79,credit_card,pickup,10,Sin notas
+928,ORD-20240107-00928,199,2024-01-07,enviado,1740.48,12,310.0,365.5,2207.12,debit_card,standard,0,Nota del cliente: Dejar en portería
+929,ORD-20250529-00929,28,2025-05-29,pendiente,2823.49,18,460.0,592.93,3368.19,bank_transfer,pickup,0,Sin notas
+930,ORD-20240401-00930,204,2024-04-01,procesando,4885.69,8,380.0,1025.99,5900.82,bank_transfer,pickup,0,Sin notas
+931,ORD-20250314-00931,10,2025-03-14,pendiente,1528.41,8,340.0,320.97,2067.11,cash_on_delivery,express,0,Nota del cliente: Dejar en portería
+932,ORD-20250318-00932,161,2025-03-18,procesando,2316.95,16,10.0,486.56,2442.8,credit_card,express,0,Nota del cliente: Llamar antes
+933,ORD-20230713-00933,173,2023-07-13,procesando,3936.61,18,40.0,826.69,4094.71,bank_transfer,express,0,Sin notas
+934,ORD-20241208-00934,284,2024-12-08,cancelado,5133.43,2,450.0,1078.02,6558.78,paypal,pickup,0,Sin notas
+935,ORD-20250703-00935,33,2025-07-03,pendiente,2133.15,2,190.0,447.96,2728.45,bank_transfer,pickup,0,Sin notas
+936,ORD-20251125-00936,42,2025-11-25,entregado,3011.4,18,130.0,632.39,3231.74,bank_transfer,same_day,0,Sin notas
+937,ORD-20230919-00937,289,2023-09-19,enviado,3596.58,15,110.0,755.28,3922.37,bank_transfer,pickup,0,Nota del cliente: Dejar en portería
+938,ORD-20240404-00938,154,2024-04-04,procesando,1057.22,12,440.0,222.02,1592.37,credit_card,pickup,2,Sin notas
+939,ORD-20241124-00939,198,2024-11-24,pendiente,4097.11,17,10.0,860.39,4270.99,bank_transfer,standard,0,Sin notas
+940,ORD-20230910-00940,100,2023-09-10,enviado,1088.37,7,210.0,228.56,1450.74,bank_transfer,standard,0,Sin notas
+941,ORD-20251109-00941,291,2025-11-09,procesando,354.83,10,150.0,74.51,543.86,bank_transfer,same_day,0,Sin notas
+942,ORD-20250213-00942,214,2025-02-13,pendiente,1973.16,10,370.0,414.36,2560.2,paypal,express,0,Sin notas
+943,ORD-20240829-00943,279,2024-08-29,cancelado,6016.62,17,130.0,1263.49,6387.28,bank_transfer,express,6,Sin notas
+944,ORD-20230118-00944,64,2023-01-18,pendiente,197.82,14,430.0,41.54,641.67,credit_card,pickup,0,Nota del cliente: Llamar antes
+945,ORD-20240821-00945,174,2024-08-21,cancelado,657.57,6,470.0,138.09,1226.21,credit_card,express,0,Sin notas
+946,ORD-20240725-00946,235,2024-07-25,cancelado,2120.79,6,0.0,445.37,2438.91,credit_card,pickup,9,Sin notas
+947,ORD-20250614-00947,38,2025-06-14,procesando,3059.72,18,190.0,642.54,3341.51,debit_card,same_day,0,Nota del cliente: Llamar antes
+948,ORD-20241114-00948,240,2024-11-14,procesando,474.6,0,380.0,99.67,954.27,bank_transfer,express,0,Sin notas
+949,ORD-20230130-00949,113,2023-01-30,procesando,4842.46,13,240.0,1016.92,5469.86,paypal,express,0,Sin notas
+950,ORD-20241101-00950,248,2024-11-01,pendiente,1057.85,15,90.0,222.15,1211.32,debit_card,standard,0,Sin notas
+951,ORD-20230708-00951,260,2023-07-08,pendiente,2561.05,7,420.0,537.82,3339.6,debit_card,same_day,0,Sin notas
+952,ORD-20240216-00952,318,2024-02-16,pendiente,761.55,11,460.0,159.93,1297.71,credit_card,express,2,Sin notas
+953,ORD-20251225-00953,48,2025-12-25,cancelado,534.13,15,320.0,112.17,886.18,paypal,same_day,5,Sin notas
+954,ORD-20230421-00954,225,2023-04-21,procesando,2515.57,9,140.0,528.27,2957.44,paypal,standard,0,Nota del cliente: Dejar en portería
+955,ORD-20231009-00955,271,2023-10-09,procesando,1177.32,3,280.0,247.24,1669.24,paypal,standard,0,Sin notas
+956,ORD-20250226-00956,239,2025-02-26,entregado,2943.37,10,90.0,618.11,3357.14,paypal,standard,8,Sin notas
+957,ORD-20251115-00957,159,2025-11-15,entregado,745.18,4,250.0,156.49,1121.86,cash_on_delivery,express,0,Sin notas
+958,ORD-20251219-00958,50,2025-12-19,pendiente,4051.12,19,490.0,850.74,4622.15,paypal,standard,0,Sin notas
+959,ORD-20241020-00959,92,2024-10-20,procesando,4498.87,8,450.0,944.76,5533.72,cash_on_delivery,pickup,0,Sin notas
+960,ORD-20240609-00960,278,2024-06-09,enviado,4137.18,18,170.0,868.81,4431.3,credit_card,standard,0,Sin notas
+961,ORD-20250610-00961,3,2025-06-10,enviado,61.7,19,390.0,12.96,452.94,bank_transfer,standard,7,Sin notas
+962,ORD-20250123-00962,249,2025-01-23,entregado,5690.79,12,220.0,1195.07,6422.97,cash_on_delivery,express,0,Sin notas
+963,ORD-20240131-00963,121,2024-01-31,procesando,1388.46,13,470.0,291.58,1969.54,cash_on_delivery,express,7,Sin notas
+964,ORD-20231003-00964,75,2023-10-03,pendiente,3750.23,15,30.0,787.55,4005.25,credit_card,pickup,8,Sin notas
+965,ORD-20231011-00965,195,2023-10-11,procesando,1306.08,4,130.0,274.28,1658.12,bank_transfer,standard,6,Nota del cliente: Llamar antes
+966,ORD-20240724-00966,23,2024-07-24,entregado,1825.0,4,20.0,383.25,2155.25,paypal,express,0,Sin notas
+967,ORD-20251124-00967,149,2025-11-24,cancelado,588.15,9,320.0,123.51,978.73,bank_transfer,pickup,0,Sin notas
+968,ORD-20250328-00968,253,2025-03-28,procesando,2670.0,2,230.0,560.7,3407.3,debit_card,express,9,Sin notas
+969,ORD-20240118-00969,201,2024-01-18,pendiente,8010.51,20,110.0,1682.21,8200.62,cash_on_delivery,pickup,0,Sin notas
+970,ORD-20240723-00970,47,2024-07-23,cancelado,1490.27,20,270.0,312.96,1775.18,credit_card,express,0,Sin notas
+971,ORD-20230223-00971,304,2023-02-23,cancelado,2093.34,14,130.0,439.6,2369.87,paypal,standard,6,Sin notas
+972,ORD-20240416-00972,198,2024-04-16,enviado,1859.51,14,20.0,390.5,2009.68,paypal,same_day,0,Sin notas
+973,ORD-20230724-00973,308,2023-07-24,procesando,2972.33,19,360.0,624.19,3391.78,cash_on_delivery,same_day,0,Sin notas
+974,ORD-20231203-00974,330,2023-12-03,procesando,473.28,11,500.0,99.39,1020.61,paypal,standard,0,Sin notas
+975,ORD-20230930-00975,88,2023-09-30,entregado,896.8,4,380.0,188.33,1429.26,cash_on_delivery,express,5,Sin notas
+976,ORD-20230927-00976,3,2023-09-27,pendiente,2106.27,6,160.0,442.32,2582.21,paypal,pickup,0,Sin notas
+977,ORD-20250929-00977,139,2025-09-29,enviado,1436.03,13,130.0,301.57,1680.92,credit_card,standard,0,Sin notas
+978,ORD-20241006-00978,54,2024-10-06,enviado,2156.86,20,420.0,452.94,2598.43,credit_card,pickup,5,Sin notas
+979,ORD-20250721-00979,92,2025-07-21,cancelado,1641.48,11,460.0,344.71,2265.63,paypal,same_day,0,Nota del cliente: Dejar en portería
+980,ORD-20230830-00980,73,2023-08-30,cancelado,5693.71,13,100.0,1195.68,6249.21,bank_transfer,express,1,Sin notas
+981,ORD-20250406-00981,200,2025-04-06,enviado,1363.74,6,410.0,286.39,1978.31,paypal,standard,5,Sin notas
+982,ORD-20240703-00982,83,2024-07-03,entregado,5498.07,17,250.0,1154.59,5967.99,credit_card,same_day,6,Sin notas
+983,ORD-20250805-00983,94,2025-08-05,pendiente,2151.5,14,160.0,451.82,2462.11,cash_on_delivery,same_day,8,Sin notas
+984,ORD-20240320-00984,244,2024-03-20,procesando,1742.29,2,120.0,365.88,2193.32,paypal,pickup,0,Nota del cliente: Llamar antes
+985,ORD-20240904-00985,141,2024-09-04,entregado,5602.21,7,340.0,1176.46,6726.52,debit_card,standard,8,Sin notas
+986,ORD-20230809-00986,70,2023-08-09,pendiente,4352.03,2,180.0,913.93,5358.92,credit_card,pickup,0,Sin notas
+987,ORD-20230630-00987,181,2023-06-30,entregado,1962.82,12,50.0,412.19,2189.47,credit_card,standard,5,Sin notas
+988,ORD-20240618-00988,206,2024-06-18,entregado,2621.99,3,490.0,550.62,3583.95,paypal,pickup,0,Sin notas
+989,ORD-20241214-00989,64,2024-12-14,enviado,6442.02,0,10.0,1352.82,7804.84,credit_card,pickup,0,Sin notas
+990,ORD-20240604-00990,212,2024-06-04,enviado,1282.67,0,200.0,269.36,1752.03,paypal,pickup,0,Nota del cliente: Entregar por la tarde
+991,ORD-20230527-00991,193,2023-05-27,procesando,4541.85,17,390.0,953.79,5113.53,paypal,standard,0,Sin notas
+992,ORD-20250116-00992,289,2025-01-16,procesando,1944.24,1,350.0,408.29,2683.09,credit_card,same_day,0,Sin notas
+993,ORD-20240815-00993,187,2024-08-15,enviado,4050.45,10,440.0,850.59,4936.0,debit_card,pickup,0,Sin notas
+994,ORD-20230806-00994,21,2023-08-06,procesando,823.68,19,130.0,172.97,970.15,credit_card,pickup,0,Sin notas
+995,ORD-20250515-00995,320,2025-05-15,procesando,261.68,20,160.0,54.95,424.29,cash_on_delivery,express,0,Sin notas
+996,ORD-20231103-00996,183,2023-11-03,enviado,4056.41,11,30.0,851.85,4492.05,cash_on_delivery,express,7,Sin notas
+997,ORD-20230325-00997,231,2023-03-25,enviado,1271.82,8,400.0,267.08,1837.15,cash_on_delivery,express,0,Sin notas
+998,ORD-20250109-00998,127,2025-01-09,entregado,600.78,5,170.0,126.16,866.9,cash_on_delivery,express,0,Sin notas
+999,ORD-20230921-00999,199,2023-09-21,entregado,2384.03,13,200.0,500.65,2774.76,bank_transfer,pickup,0,Nota del cliente: Envolver para regalo
+1000,ORD-20240124-01000,62,2024-01-24,cancelado,1333.83,4,400.0,280.1,1960.58,credit_card,standard,10,Sin notas

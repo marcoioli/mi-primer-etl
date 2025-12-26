@@ -1,0 +1,11 @@
+promotion_id,promotion_code,promotion_name,promotion_type,discount_value,min_order_amount,max_uses,current_uses,start_date,end_date,is_active
+1,PROMO1CA617,Promoción 1,free_shipping,35,690,5463,320,2024-05-01,2024-07-19,true
+2,PROMODCE5D6,Promoción 2,buy_x_get_y,50,810,7632,247,2024-05-20,2024-07-23,true
+3,PROMO0577A6,Promoción 3,percentage,48,190,4812,401,2024-02-04,2024-04-25,true
+4,PROMO53B89F,Promoción 4,fixed_amount,27,600,9497,58,2024-01-12,2024-02-22,false
+5,PROMO289A2D,Promoción 5,buy_x_get_y,13,50,1381,232,2024-03-29,2024-06-01,true
+6,PROMO187479,Promoción 6,buy_x_get_y,39,60,8737,472,2024-04-12,2024-06-30,true
+7,PROMO4FE92A,Promoción 7,fixed_amount,33,870,6595,144,2024-03-17,2024-03-31,false
+8,PROMO4ED528,Promoción 8,percentage,17,670,1866,31,2024-03-08,2024-06-01,false
+9,PROMO1AB1B4,Promoción 9,percentage,22,410,9825,66,2024-01-30,2024-04-14,true
+10,PROMOEFAE92,Promoción 10,percentage,37,460,8763,416,2024-04-20,2024-07-08,true
